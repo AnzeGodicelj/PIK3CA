@@ -13,4 +13,4 @@ with SNV4818 (RAE346) added from SABCS 2026 poster P1-4-25 (numbered P1-4-22 in 
 
 Run: `pip install matplotlib scipy jupyter`, then `jupyter nbconvert --to notebook --execute --inplace three_asset_comparison.ipynb` from this folder.
 
-SNV4818 response-by-mutation counts were read by eye from the tracks under the poster's waterfall plots; Novartis did not tabulate them.
+SNV4818 response-by-mutation counts come from the poster's colour-coded mutation key against the best-response row (Figures 2, 3 and 4 agree); Novartis shows this per patient but does not tabulate it.

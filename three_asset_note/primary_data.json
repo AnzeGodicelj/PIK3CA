@@ -22,7 +22,7 @@
    "url": "https://sabcs.org/events/2026/poster-session-1-2/"
   },
   "snv_poster_read": {
-   "citation": "Same poster, Figures 2 and 3: counts read by eye from the mutation and best-response tracks (not tabulated by Novartis)",
+   "citation": "Same poster, Figures 2, 3 and 4: counts taken from the colour-coded PIK3CA mutation key (bar colour in Figure 4, tile row in Figure 2, HX/DM/EX column in Figure 3) against the best-response row. The three figures agree. Novartis shows this per patient but does not tabulate it.",
    "url": "https://sabcs.org/events/2026/poster-session-1-2/"
   },
   "synnovation_patent": {
@@ -403,7 +403,7 @@
    "source": "zovega_framework"
   },
   {
-   "block": "SNV4818 + fulv (read from poster waterfall)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv",
    "label": "H1047X alone",
    "x": 4,
@@ -412,7 +412,7 @@
    "source": "snv_poster_read"
   },
   {
-   "block": "SNV4818 + fulv (read from poster waterfall)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv_light",
    "label": "double / other",
    "x": 2,
@@ -421,7 +421,7 @@
    "source": "snv_poster_read"
   },
   {
-   "block": "SNV4818 + fulv (read from poster waterfall)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv",
    "label": "E542X/E545X alone",
    "x": 0,
@@ -684,7 +684,11 @@
    },
    {
     "file": "snv4818_poster_waterfall.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2. Check, reading the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2 (tumour waterfall). Check the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X. These are the denominators plotted."
+   },
+   {
+    "file": "snv4818_poster_ctdna_by_mutation.jpg",
+    "check": "Same poster, Figure 4 (Results 11 of 12): ctDNA change at C2D1 with bars colour-coded by mutation and BOR underneath. Cross-check of responders: (B) fulvestrant, 6 cPR = 4 teal H1047X bars + 2 purple double/other bars, none white; (A) monotherapy, 5 cPR = 3 H1047X + 2 double/other, none E542X/E545X. Also check the ctDNA split in 4d: fulvestrant bars at or below -50% are 9 of 9 H1047X, 4 of 5 double/other, 3 of 4 E542X/E545X (16/18, matching the poster text)."
    },
    {
     "file": "snv4818_poster_swimmer_pfs.jpg",
@@ -713,5 +717,35 @@
  "no_screenshot": [
   "Tersolisib + fulvestrant 11/31 (ASCO 2026 abstract 1072): cited from the abstract text in the ZOVEGA comparison; no screenshot exists.",
   "SNV4818 + fulvestrant prior fulvestrant or SERD 28.6%: SABCS abstract text only; not on the poster."
- ]
+ ],
+ "snv4818_ctdna_by_mutation": {
+  "source": "snv_poster_read",
+  "note": "ctDNA fall of 50% or more at C2D1, counted from bar colours in poster Figure 4. Fulvestrant counts sum to the poster's 16/18. Monotherapy helical count is approximate: three bars near zero have no visible colour.",
+  "fulvestrant": [
+   {
+    "mutation": "H1047X",
+    "x": 9,
+    "n": 9,
+    "cleared": 8
+   },
+   {
+    "mutation": "double / other",
+    "x": 4,
+    "n": 5,
+    "cleared": 2
+   },
+   {
+    "mutation": "E542X/E545X",
+    "x": 3,
+    "n": 4,
+    "cleared": 1,
+    "best_response": "1 SD, 1 non-CR/non-PD, 2 not yet evaluable; no PR"
+   }
+  ],
+  "monotherapy_helical": {
+   "x_at_least": 7,
+   "n_about": 12,
+   "best_response": "no PR"
+  }
+ }
 }
