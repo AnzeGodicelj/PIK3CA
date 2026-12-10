@@ -7,7 +7,7 @@ with SNV4818 (RAE346) added from SABCS 2026 poster P1-4-25 (numbered P1-4-22 in 
 - `primary_data.json` is the single source of all primary data. Every row names its source, and its `screenshots` key lists the image and what to check for each dataset.
 - `three_asset_comparison.ipynb` reads that file, computes exact 95% CIs and Fisher tests, and draws the figures.
 - `three_asset_comparison.html` is the executed notebook, viewable without Python.
-- `source_screenshots/` holds every source image for all three assets. The notebook shows them before the code that uses each dataset, with what to check, so each plotted number can be verified against its source.
+- `source_screenshots/` holds every source image for all three assets. The notebook shows them before the code that uses each dataset, with what to check, so each plotted number can be verified against its source. The exact numbers used are boxed in red on each screenshot; the box coordinates live in `primary_data.json`.
 - `figures/` holds the rendered figures.
 - `fonts/` holds Roboto Condensed (SIL Open Font License).
 

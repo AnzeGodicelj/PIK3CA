@@ -1,5 +1,5 @@
 {
- "_readme": "Single source of primary data for three_asset_comparison.ipynb. Every row names its source id from 'sources'. x/n are patients; values in 'baseline' and 'safety' are % of patients; null = not reported. 'screenshots' under each section lists the source images (in source_screenshots/) shown in the notebook before that section's code, with what to check in each.",
+ "_readme": "Single source of primary data for three_asset_comparison.ipynb. Every row names its source id from 'sources'. x/n are patients; values in 'baseline' and 'safety' are % of patients; null = not reported. 'screenshots' under each section lists the source images (in source_screenshots/) shown in the notebook before that section's code, with what to check in each. Each screenshot entry may carry 'boxes': fractional [x0, y0, x1, y1] rectangles marking the exact numbers taken from that image; the notebook draws them in red.",
  "sources": {
   "zovega_framework": {
    "citation": "Zovegalisib vs tersolisib SABCS 2026 comparison (data tables and the company posters it cites; poster cutoff 25 Sep 2026)",
@@ -240,12 +240,12 @@
     "style": "ter3",
     "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; median 1 prior line, at most 2 allowed)",
     "values": [
-     63.2,
-     34.5,
+     63.4,
+     34.7,
      8.1,
      0,
-     60.2,
-     51.6
+     59.9,
+     51.4
     ],
     "source": "zovega_framework"
    },
@@ -582,35 +582,243 @@
   "orr": [
    {
     "file": "relay_esmo_tat_slide8_orr.png",
-    "check": "Varkaris et al., ESMO TAT 2026, slide 8. Check: zovegalisib 400 mg BID fed + fulv ORR 15/35 (42.9%; CI 26.3 to 60.6), confirmed; 2L only 52.4% of N = 21, i.e. 11/21."
+    "check": "Varkaris et al., ESMO TAT 2026, slide 8. Check: zovegalisib 400 mg BID fed + fulv ORR 15/35 (42.9%; CI 26.3 to 60.6), confirmed; 2L only 52.4% of N = 21, i.e. 11/21.",
+    "boxes": [
+     [
+      0.3903,
+      0.2679,
+      0.4354,
+      0.2926
+     ],
+     [
+      0.4403,
+      0.271,
+      0.4865,
+      0.2981
+     ],
+     [
+      0.4299,
+      0.3617,
+      0.467,
+      0.3833
+     ],
+     [
+      0.4729,
+      0.3617,
+      0.5135,
+      0.3889
+     ]
+    ]
    },
    {
     "file": "relay_asco2025_waterfall_pfs.png",
-    "check": "Relay, ASCO 2025 poster, Figure 4. Check: zovegalisib 600 mg BID fasted + fulv ORR 12/31 (38.7%)."
+    "check": "Relay, ASCO 2025 poster, Figure 4. Check: zovegalisib 600 mg BID fasted + fulv ORR 12/31 (38.7%).",
+    "boxes": [
+     [
+      0.2771,
+      0.2995,
+      0.3208,
+      0.3126
+     ],
+     [
+      0.3262,
+      0.2998,
+      0.3812,
+      0.3133
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_methods_cutoff.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Methods. Check: data cutoff 26 May 2026 (poster presented 9 Dec 2026)."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Methods. Check: data cutoff 26 May 2026 (poster presented 9 Dec 2026).",
+    "boxes": [
+     [
+      0.6354,
+      0.7427,
+      0.7496,
+      0.7741
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_doses.jpg",
-    "check": "Same poster, Results 1 of 12. Check: fulvestrant doses 60 mg QD (8), 100 mg QD (11), 140 mg QD (2); monotherapy 40 mg QD to 180 mg QD."
+    "check": "Same poster, Results 1 of 12. Check: fulvestrant doses 60 mg QD (8), 100 mg QD (11), 140 mg QD (2); monotherapy 40 mg QD to 180 mg QD.",
+    "boxes": [
+     [
+      0.0746,
+      0.4959,
+      0.4921,
+      0.5295
+     ],
+     [
+      0.785,
+      0.4519,
+      0.8742,
+      0.4855
+     ],
+     [
+      0.5208,
+      0.5921,
+      0.705,
+      0.6249
+     ],
+     [
+      0.8133,
+      0.2148,
+      0.9079,
+      0.2476
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_efficacy_text.jpg",
-    "check": "Same poster, Results 6 of 12. Check: fulvestrant 6 confirmed PR of 11 evaluable (55%); monotherapy 5 confirmed PR of 35 (14%), 1 unconfirmed."
+    "check": "Same poster, Results 6 of 12. Check: fulvestrant 6 confirmed PR of 11 evaluable (55%); monotherapy 5 confirmed PR of 35 (14%), 1 unconfirmed.",
+    "boxes": [
+     [
+      0.1275,
+      0.5064,
+      0.2346,
+      0.5329
+     ],
+     [
+      0.6787,
+      0.5102,
+      0.8871,
+      0.5443
+     ],
+     [
+      0.4167,
+      0.3732,
+      0.5092,
+      0.4058
+     ],
+     [
+      0.4392,
+      0.4156,
+      0.5967,
+      0.4497
+     ],
+     [
+      0.0604,
+      0.4534,
+      0.3442,
+      0.4868
+     ],
+     [
+      0.5458,
+      0.3232,
+      0.6388,
+      0.3497
+     ]
+    ]
    },
    {
     "file": "relay_deck_s16_orr.png",
-    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: zovegalisib + atirmociclib + fulv ORR 15/34, all responses."
+    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: zovegalisib + atirmociclib + fulv ORR 15/34, all responses.",
+    "boxes": [
+     [
+      0.465,
+      0.2433,
+      0.5346,
+      0.2648
+     ],
+     [
+      0.4817,
+      0.3033,
+      0.5183,
+      0.3225
+     ]
+    ]
    },
    {
     "file": "relay_deck_s16_footnote.png",
-    "check": "Same slide, footnote. Check: 'ORR includes 2 unconfirmed PR', so 13/34 confirmed."
+    "check": "Same slide, footnote. Check: 'ORR includes 2 unconfirmed PR', so 13/34 confirmed.",
+    "boxes": [
+     [
+      0.0262,
+      0.5806,
+      0.1592,
+      0.7849
+     ]
+    ]
    },
    {
     "file": "terso_sabcs26_p11_table.png",
-    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Figure 4 table (cutoff 25 Sep 2026). Check: tersolisib 60 mg triplets 18/70, all responses."
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Figure 4 table (cutoff 25 Sep 2026). Check: tersolisib 60 mg triplets 18/70, all responses.",
+    "boxes": [
+     [
+      0.1976,
+      0.3903,
+      0.2204,
+      0.4463
+     ],
+     [
+      0.3433,
+      0.3903,
+      0.3657,
+      0.4463
+     ],
+     [
+      0.4893,
+      0.3903,
+      0.5123,
+      0.4463
+     ],
+     [
+      0.6875,
+      0.3903,
+      0.7105,
+      0.4463
+     ],
+     [
+      0.1974,
+      0.4871,
+      0.2046,
+      0.5356
+     ],
+     [
+      0.2073,
+      0.4902,
+      0.2206,
+      0.5461
+     ],
+     [
+      0.3452,
+      0.4871,
+      0.352,
+      0.534
+     ],
+     [
+      0.355,
+      0.4902,
+      0.3639,
+      0.5461
+     ],
+     [
+      0.4899,
+      0.4856,
+      0.4958,
+      0.5356
+     ],
+     [
+      0.4982,
+      0.4902,
+      0.5117,
+      0.5461
+     ],
+     [
+      0.6871,
+      0.4871,
+      0.6944,
+      0.534
+     ],
+     [
+      0.6972,
+      0.4902,
+      0.7105,
+      0.5461
+     ]
+    ]
    },
    {
     "file": "terso_sabcs26_p11_footnote.png",
@@ -620,49 +828,599 @@
   "baseline": [
    {
     "file": "relay_esmo_tat_slide6_baseline.png",
-    "check": "Varkaris et al., ESMO TAT 2026, slide 6. Check: zovegalisib + fulv 400 mg BID fed, n = 60: prior CDK4/6i 98.3, fulvestrant or SERD 43.3, chemo/ADC 18.3, visceral 71.7, prediabetes or diabetes 48.3."
+    "check": "Varkaris et al., ESMO TAT 2026, slide 6. Check: zovegalisib + fulv 400 mg BID fed, n = 60: prior CDK4/6i 98.3, fulvestrant or SERD 43.3, chemo/ADC 18.3, visceral 71.7, prediabetes or diabetes 48.3.",
+    "boxes": [
+     [
+      0.5868,
+      0.4074,
+      0.6344,
+      0.4315
+     ],
+     [
+      0.5868,
+      0.4728,
+      0.6344,
+      0.4969
+     ],
+     [
+      0.5872,
+      0.6852,
+      0.6344,
+      0.7093
+     ],
+     [
+      0.5868,
+      0.7216,
+      0.6344,
+      0.7457
+     ],
+     [
+      0.6031,
+      0.7574,
+      0.6337,
+      0.7815
+     ]
+    ]
    },
    {
     "file": "relay_deck_s14_baseline.png",
-    "check": "Relay triplet deck, 27 Apr 2026, slide 14. Check: n = 62: prior CDK4/6i 95.2, fulvestrant or SERD 58.1, chemo/ADC 29.0, 3+ lines 21.0, visceral 62.9, prediabetes or diabetes 46.8; median 2 prior lines."
+    "check": "Relay triplet deck, 27 Apr 2026, slide 14. Check: n = 62: prior CDK4/6i 95.2, fulvestrant or SERD 58.1, chemo/ADC 29.0, 3+ lines 21.0, visceral 62.9, prediabetes or diabetes 46.8; median 2 prior lines.",
+    "boxes": [
+     [
+      0.5387,
+      0.4638,
+      0.5829,
+      0.483
+     ],
+     [
+      0.5387,
+      0.5333,
+      0.5829,
+      0.5525
+     ],
+     [
+      0.5392,
+      0.7056,
+      0.5829,
+      0.7256
+     ],
+     [
+      0.5387,
+      0.7751,
+      0.5829,
+      0.7951
+     ],
+     [
+      0.5387,
+      0.8107,
+      0.5829,
+      0.8299
+     ],
+     [
+      0.5392,
+      0.8447,
+      0.5829,
+      0.8646
+     ]
+    ]
    },
    {
     "file": "terso_sabcs26_p6_baseline.png",
-    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 1. Check: tersolisib 60 mg triplets, n = 109 (three partner columns combined): prior CDK4/6i 63.2, SERD 34.5, chemo 8.1, 3+ lines 0, visceral 60.2, prediabetes or diabetes 51.6."
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 1, 60 mg columns (n = 50, 23, 36; total 109). The poster gives prior therapy as % only, so these are n-weighted means as in the ZOVEGA framework: prior CDK4/6i (52, 70, 75) = 63.4; prior SERD (36, 30, 36) = 34.7; prior chemotherapy (6, 13, 8) = 8.1; visceral (58, 75, 53) = 59.9 (the poster's percentages use non-missing data, so the ribociclib 15 (75) is 15 of 20; by counts 63 of 106 = 59.4). Prediabetes or diabetes by counts: (18+12) + (8+2) + (10+6) = 56/109 = 51.4. Prior lines: median 1, range 0 to 2, so 3 or more lines = 0.",
+    "boxes": [
+     [
+      0.321,
+      0.344,
+      0.353,
+      0.3652
+     ],
+     [
+      0.5373,
+      0.344,
+      0.569,
+      0.3652
+     ],
+     [
+      0.7534,
+      0.344,
+      0.7853,
+      0.3652
+     ],
+     [
+      0.4212,
+      0.4547,
+      0.4401,
+      0.4759
+     ],
+     [
+      0.4437,
+      0.4547,
+      0.4466,
+      0.4714
+     ],
+     [
+      0.45,
+      0.4547,
+      0.4615,
+      0.4714
+     ],
+     [
+      0.4659,
+      0.4547,
+      0.4845,
+      0.4759
+     ],
+     [
+      0.523,
+      0.4547,
+      0.5282,
+      0.4714
+     ],
+     [
+      0.5706,
+      0.4547,
+      0.5831,
+      0.4759
+     ],
+     [
+      0.6216,
+      0.4547,
+      0.6331,
+      0.4714
+     ],
+     [
+      0.6375,
+      0.4547,
+      0.6627,
+      0.4759
+     ],
+     [
+      0.6601,
+      0.4444,
+      0.6643,
+      0.4779
+     ],
+     [
+      0.6671,
+      0.4547,
+      0.6778,
+      0.4714
+     ],
+     [
+      0.7708,
+      0.4547,
+      0.774,
+      0.4714
+     ],
+     [
+      0.7776,
+      0.4547,
+      0.7827,
+      0.4714
+     ],
+     [
+      0.7869,
+      0.4547,
+      0.8056,
+      0.4759
+     ],
+     [
+      0.8377,
+      0.4547,
+      0.8494,
+      0.4714
+     ],
+     [
+      0.8536,
+      0.4547,
+      0.879,
+      0.4759
+     ],
+     [
+      0.3313,
+      0.6348,
+      0.3427,
+      0.6516
+     ],
+     [
+      0.5474,
+      0.6348,
+      0.5587,
+      0.6516
+     ],
+     [
+      0.7637,
+      0.6348,
+      0.7752,
+      0.6516
+     ],
+     [
+      0.3312,
+      0.7092,
+      0.3427,
+      0.7259
+     ],
+     [
+      0.5474,
+      0.7092,
+      0.5587,
+      0.7259
+     ],
+     [
+      0.7637,
+      0.7092,
+      0.7752,
+      0.7259
+     ],
+     [
+      0.3266,
+      0.7835,
+      0.3472,
+      0.8002
+     ],
+     [
+      0.5401,
+      0.7835,
+      0.5665,
+      0.8002
+     ],
+     [
+      0.7589,
+      0.7835,
+      0.7796,
+      0.8002
+     ],
+     [
+      0.3196,
+      0.8211,
+      0.3312,
+      0.8378
+     ],
+     [
+      0.3353,
+      0.8207,
+      0.354,
+      0.8423
+     ],
+     [
+      0.5363,
+      0.8211,
+      0.5474,
+      0.8378
+     ],
+     [
+      0.5516,
+      0.8207,
+      0.5702,
+      0.8423
+     ],
+     [
+      0.7526,
+      0.8211,
+      0.7635,
+      0.8378
+     ],
+     [
+      0.7677,
+      0.8207,
+      0.7863,
+      0.8423
+     ],
+     [
+      0.3214,
+      0.5956,
+      0.325,
+      0.6119
+     ],
+     [
+      0.3304,
+      0.5952,
+      0.3528,
+      0.6168
+     ],
+     [
+      0.5377,
+      0.5956,
+      0.5411,
+      0.6119
+     ],
+     [
+      0.5466,
+      0.5952,
+      0.569,
+      0.6168
+     ],
+     [
+      0.7538,
+      0.5956,
+      0.7573,
+      0.6119
+     ],
+     [
+      0.7627,
+      0.5952,
+      0.7851,
+      0.6168
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_baseline.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 1. Check: SNV4818 + fulv n = 21: prediabetes 9 (43%), diabetes 0; median 1 prior line (1 to 3); H1047X 52%, E542X/E545X 19%, double/other 29%. Prior CDK4/6i 100% is on the doses page above; prior fulvestrant or SERD 28.6% is from the abstract text only (no screenshot)."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 1. Check: SNV4818 + fulv n = 21: prediabetes 9 (43%), diabetes 0; median 1 prior line (1 to 3); H1047X 52%, E542X/E545X 19%, double/other 29%. Prior CDK4/6i 100% is on the doses page above; prior fulvestrant or SERD 28.6% is from the abstract text only (no screenshot).",
+    "boxes": [
+     [
+      0.5575,
+      0.5846,
+      0.5992,
+      0.6058
+     ],
+     [
+      0.5575,
+      0.9075,
+      0.5992,
+      0.9279
+     ],
+     [
+      0.55,
+      0.79,
+      0.6,
+      0.825
+     ],
+     [
+      0.55,
+      0.827,
+      0.6,
+      0.862
+     ],
+     [
+      0.55,
+      0.864,
+      0.61,
+      0.898
+     ]
+    ]
    }
   ],
   "safety": [
    {
     "file": "relay_esmo_tat_slide10_traes.png",
-    "check": "Varkaris et al., ESMO TAT 2026, slide 10. Check: zovegalisib + fulv 400 mg BID fed, n = 60, treatment-related: hyperglycemia 43% (grade 3 8%), rash 8% (grade 3 2%), stomatitis 8%."
+    "check": "Varkaris et al., ESMO TAT 2026, slide 10. Check: zovegalisib + fulv 400 mg BID fed, n = 60, treatment-related: hyperglycemia 43% (grade 3 8%), rash 8% (grade 3 2%), stomatitis 8%.",
+    "boxes": [
+     [
+      0.45,
+      0.385,
+      0.645,
+      0.42
+     ],
+     [
+      0.45,
+      0.668,
+      0.51,
+      0.705
+     ],
+     [
+      0.45,
+      0.71,
+      0.51,
+      0.745
+     ],
+     [
+      0.435,
+      0.1207,
+      0.4838,
+      0.1526
+     ]
+    ]
    },
    {
     "file": "relay_asco2025_safety_table.png",
-    "check": "Relay, ASCO 2025 poster, Table 2, 600 mg BID column (N = 64). Check: hyperglycemia 51.6 / 3.1, rash 12.5 / 1.6, stomatitis 4.7."
+    "check": "Relay, ASCO 2025 poster, Table 2, 600 mg BID column (N = 64). Check: hyperglycemia 51.6 / 3.1, rash 12.5 / 1.6, stomatitis 4.7.",
+    "boxes": [
+     [
+      0.5133,
+      0.346,
+      0.5533,
+      0.3653
+     ],
+     [
+      0.6146,
+      0.346,
+      0.6458,
+      0.3653
+     ],
+     [
+      0.5138,
+      0.7999,
+      0.5533,
+      0.8192
+     ],
+     [
+      0.615,
+      0.7999,
+      0.6462,
+      0.8192
+     ],
+     [
+      0.5171,
+      0.8452,
+      0.5492,
+      0.8653
+     ],
+     [
+      0.6204,
+      0.846,
+      0.64,
+      0.8653
+     ]
+    ]
    },
    {
     "file": "relay_deck_s18_table.png",
-    "check": "Relay triplet deck, 27 Apr 2026, slide 18. Check: n = 62, treatment-related: hyperglycemia 23 / 0, rash 34 / 7; stomatitis not listed (below 15%), plotted as n.r."
+    "check": "Relay triplet deck, 27 Apr 2026, slide 18. Check: n = 62, treatment-related: hyperglycemia 23 / 0, rash 34 / 7; stomatitis not listed (below 15%), plotted as n.r.",
+    "boxes": [
+     [
+      0.4813,
+      0.6903,
+      0.5162,
+      0.7074
+     ],
+     [
+      0.7829,
+      0.6898,
+      0.8079,
+      0.7079
+     ],
+     [
+      0.4813,
+      0.5184,
+      0.5162,
+      0.5355
+     ],
+     [
+      0.9125,
+      0.5179,
+      0.9367,
+      0.536
+     ]
+    ]
    },
    {
     "file": "terso_sabcs26_p9_table.png",
-    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 2, 60 mg columns summed over partners (N = 109). Check: hyperglycemia 21/109 = 19.3% (grade 3 0), rash 10/109 = 9.2% (grade 3 0), stomatitis 19/109 = 17.4%."
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 2, 60 mg columns summed over partners (N = 109). Check: hyperglycemia 10 + 6 + 5 = 21/109 = 19.3% (grade 3 0), rash 3 + 3 + 4 = 10/109 = 9.2% (grade 3 0), stomatitis 14 + 3 + 2 = 19/109 = 17.4%.",
+    "boxes": [
+     [
+      0.215,
+      0.3756,
+      0.335,
+      0.4136
+     ],
+     [
+      0.48,
+      0.3756,
+      0.59,
+      0.4136
+     ],
+     [
+      0.735,
+      0.3756,
+      0.85,
+      0.4136
+     ],
+     [
+      0.215,
+      0.777,
+      0.335,
+      0.813
+     ],
+     [
+      0.48,
+      0.777,
+      0.59,
+      0.813
+     ],
+     [
+      0.735,
+      0.777,
+      0.85,
+      0.813
+     ],
+     [
+      0.215,
+      0.8099,
+      0.335,
+      0.8435
+     ],
+     [
+      0.48,
+      0.8099,
+      0.59,
+      0.8435
+     ],
+     [
+      0.735,
+      0.8099,
+      0.85,
+      0.8435
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_table2_safety.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 2. Check: hyperglycemia 7 (33%) / 1 (5%) with fulvestrant, 8 (20%) / 3 (7%) monotherapy; rash 4 (19%) / 0 and 6 (15%) / 0; stomatitis 3 (14%) and 2 (5%)."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 2. Check: hyperglycemia 7 (33%) / 1 (5%) with fulvestrant, 8 (20%) / 3 (7%) monotherapy; rash 4 (19%) / 0 and 6 (15%) / 0; stomatitis 3 (14%) and 2 (5%).",
+    "boxes": [
+     [
+      0.385,
+      0.5112,
+      0.47,
+      0.5562
+     ],
+     [
+      0.58,
+      0.5112,
+      0.68,
+      0.5562
+     ],
+     [
+      0.385,
+      0.5596,
+      0.47,
+      0.6045
+     ],
+     [
+      0.58,
+      0.5596,
+      0.68,
+      0.6045
+     ],
+     [
+      0.385,
+      0.6079,
+      0.47,
+      0.6528
+     ],
+     [
+      0.58,
+      0.6079,
+      0.68,
+      0.6528
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_safety_text.jpg",
-    "check": "Same poster, Results 3 of 12. Check: DLT of grade 2 rash at 140 mg QD; treatment-related grade 3+ 3/41 and 1/21."
+    "check": "Same poster, Results 3 of 12. Check: DLT of grade 2 rash at 140 mg QD; treatment-related grade 3+ 3/41 and 1/21.",
+    "boxes": [
+     [
+      0.4842,
+      0.7243,
+      0.63,
+      0.7506
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_tableS1_traes.jpg",
-    "check": "Same poster, Supplementary Table 1. Check: treatment-related events 26 (63.4%) and 15 (71.4%); grade 3+ 3 (7.3%) and 1 (4.8%)."
+    "check": "Same poster, Supplementary Table 1. Check: treatment-related events 26 (63.4%) and 15 (71.4%); grade 3+ 3 (7.3%) and 1 (4.8%).",
+    "boxes": [
+     [
+      0.4192,
+      0.445,
+      0.4863,
+      0.4752
+     ],
+     [
+      0.6542,
+      0.4473,
+      0.7271,
+      0.4774
+     ],
+     [
+      0.4,
+      0.5,
+      0.8,
+      0.58
+     ]
+    ]
    }
   ],
   "mutation": [
@@ -672,7 +1430,21 @@
    },
    {
     "file": "relay_deck_s16_mutation_rows.png",
-    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: kinase 44% (8/18), non-kinase 44% (7/16)."
+    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: kinase 44% (8/18), non-kinase 44% (7/16).",
+    "boxes": [
+     [
+      0.2954,
+      0.1701,
+      0.4062,
+      0.2292
+     ],
+     [
+      0.2954,
+      0.2477,
+      0.4363,
+      0.3068
+     ]
+    ]
    },
    {
     "file": "terso_sabcs26_p10_ctdna_waterfall.png",
@@ -684,15 +1456,63 @@
    },
    {
     "file": "snv4818_poster_waterfall.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2 (tumour waterfall). Check the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X. These are the denominators plotted."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2 (tumour waterfall). Check the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X. These are the denominators plotted.",
+    "boxes": [
+     [
+      0.099,
+      0.7,
+      0.516,
+      0.728
+     ],
+     [
+      0.099,
+      0.776,
+      0.516,
+      0.81
+     ],
+     [
+      0.599,
+      0.695,
+      0.968,
+      0.73
+     ],
+     [
+      0.599,
+      0.78,
+      0.968,
+      0.815
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_ctdna_by_mutation.jpg",
-    "check": "Same poster, Figure 4 (Results 11 of 12): ctDNA change at C2D1 with bars colour-coded by mutation and BOR underneath. Cross-check of responders: (B) fulvestrant, 6 cPR = 4 teal H1047X bars + 2 purple double/other bars, none white; (A) monotherapy, 5 cPR = 3 H1047X + 2 double/other, none E542X/E545X. Also check the ctDNA split in 4d: fulvestrant bars at or below -50% are 9 of 9 H1047X, 4 of 5 double/other, 3 of 4 E542X/E545X (16/18, matching the poster text)."
+    "check": "Same poster, Figure 4 (Results 11 of 12): ctDNA change at C2D1 with bars colour-coded by mutation and BOR underneath. Cross-check of responders: (B) fulvestrant, 6 cPR = 4 teal H1047X bars + 2 purple double/other bars, none white; (A) monotherapy, 5 cPR = 3 H1047X + 2 double/other, none E542X/E545X. Also check the ctDNA split in 4d: fulvestrant bars at or below -50% are 9 of 9 H1047X, 4 of 5 double/other, 3 of 4 E542X/E545X (16/18, matching the poster text).",
+    "boxes": [
+     [
+      0.06,
+      0.765,
+      0.485,
+      0.8
+     ],
+     [
+      0.575,
+      0.72,
+      0.97,
+      0.755
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_swimmer_pfs.jpg",
-    "check": "Same poster, Figure 3. Cross-check of the fulvestrant cohort: rows with measurable disease (Y) show HX 4 cPR + 1 SD, DM 2 cPR + 3 SD, EX 1 SD."
+    "check": "Same poster, Figure 3. Cross-check of the fulvestrant cohort: rows with measurable disease (Y) show HX 4 cPR + 1 SD, DM 2 cPR + 3 SD, EX 1 SD.",
+    "boxes": [
+     [
+      0.543,
+      0.386,
+      0.661,
+      0.671
+     ]
+    ]
    },
    {
     "file": "synnovation_WO2023205680_tableA.png",
@@ -702,15 +1522,467 @@
   "snv4818_poster": [
    {
     "file": "snv4818_poster_swimmer_pfs.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Results 8 of 12. Check: 6-month PFS rate 47.9% (29.6 to 64.1) monotherapy, 78.8% (38.1 to 94.3) with fulvestrant."
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Results 8 of 12. Check: 6-month PFS rate 47.9% (29.6 to 64.1) monotherapy, 78.8% (38.1 to 94.3) with fulvestrant.",
+    "boxes": [
+     [
+      0.2588,
+      0.0853,
+      0.4946,
+      0.1208
+     ],
+     [
+      0.825,
+      0.0838,
+      0.9181,
+      0.1163
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_pk_ctdna.jpg",
-    "check": "Same poster, Results 9 of 12. Check: half-life above 60 hours; ctDNA 50%+ fall 23/36 and 16/18; clearance 7/36 and 11/18."
+    "check": "Same poster, Results 9 of 12. Check: half-life above 60 hours; ctDNA 50%+ fall 23/36 and 16/18; clearance 7/36 and 11/18.",
+    "boxes": [
+     [
+      0.4612,
+      0.2716,
+      0.5546,
+      0.3015
+     ],
+     [
+      0.29,
+      0.6121,
+      0.6046,
+      0.6503
+     ],
+     [
+      0.4858,
+      0.6588,
+      0.7837,
+      0.6963
+     ]
+    ]
    },
    {
     "file": "snv4818_poster_conclusions.jpg",
-    "check": "Same poster, key findings and conclusions."
+    "check": "Same poster, key findings and conclusions.",
+    "boxes": [
+     [
+      0.6546,
+      0.4123,
+      0.8962,
+      0.4419
+     ]
+    ]
+   }
+  ],
+  "grade3": [
+   {
+    "file": "relay_esmo_tat_slide10_traes.png",
+    "check": "Relay, ESMO TAT 2026, slide 10 (400 mg BID fed + fulvestrant, n = 60, treatment-related). Grade 3 is the darkest segment. Check: diarrhea 3, fatigue 5, nausea 2, hyperglycemia 8, rash 2, stomatitis 0 (no grade 3 segment). No overall grade 3+ rate is given on this slide, and neutropenia is not listed.",
+    "boxes": [
+     [
+      0.45,
+      0.222,
+      0.7,
+      0.257
+     ],
+     [
+      0.45,
+      0.262,
+      0.7,
+      0.297
+     ],
+     [
+      0.45,
+      0.303,
+      0.7,
+      0.338
+     ],
+     [
+      0.45,
+      0.385,
+      0.645,
+      0.42
+     ],
+     [
+      0.45,
+      0.668,
+      0.51,
+      0.705
+     ],
+     [
+      0.45,
+      0.71,
+      0.51,
+      0.745
+     ]
+    ]
+   },
+   {
+    "file": "relay_asco2025_safety_table.png",
+    "check": "Relay, ASCO 2025 (600 mg BID fasted + fulvestrant, n = 64, treatment-related), grade 3 column. Check: any grade 3 TRAE 35.9; hyperglycemia 3.1, rash 1.6, stomatitis 0, diarrhea 3.1, nausea 1.6, fatigue 9.4.",
+    "boxes": [
+     [
+      0.7446,
+      0.3028,
+      0.7883,
+      0.3244
+     ],
+     [
+      0.6146,
+      0.346,
+      0.6458,
+      0.3653
+     ],
+     [
+      0.615,
+      0.7999,
+      0.6462,
+      0.8192
+     ],
+     [
+      0.6204,
+      0.846,
+      0.64,
+      0.8653
+     ],
+     [
+      0.7954,
+      0.5283,
+      0.8167,
+      0.5499
+     ],
+     [
+      0.765,
+      0.4375,
+      0.7954,
+      0.4591
+     ],
+     [
+      0.865,
+      0.3988,
+      0.9183,
+      0.4219
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s18_traes.png",
+    "check": "Relay corporate deck, slide 18 (zovegalisib + atirmociclib + fulvestrant, n = 62). Check: 40% grade 3+ treatment-related events.",
+    "boxes": [
+     [
+      0.7479,
+      0.2737,
+      0.8458,
+      0.2914
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s18_table.png",
+    "check": "Relay corporate deck, slide 18 table, grade 3+ column (treatment-related). Check: hyperglycemia 0, rash 7, diarrhea 7, nausea 2, fatigue 3, neutropenia 26. Stomatitis is not in the table.",
+    "boxes": [
+     [
+      0.7829,
+      0.6898,
+      0.8079,
+      0.7079
+     ],
+     [
+      0.9125,
+      0.5179,
+      0.9367,
+      0.536
+     ],
+     [
+      0.9125,
+      0.3459,
+      0.9367,
+      0.3641
+     ],
+     [
+      0.9071,
+      0.4034,
+      0.9417,
+      0.421
+     ],
+     [
+      0.9121,
+      0.4604,
+      0.9367,
+      0.479
+     ],
+     [
+      0.9125,
+      0.5753,
+      0.9367,
+      0.5935
+     ]
+    ]
+   },
+   {
+    "file": "terso_sabcs26_p9_safety.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, safety text (60 mg triplets, N = 109). Check: grade 3 or higher treatment-related events in 69 (63%). The poster gives no all-cause overall rate.",
+    "boxes": [
+     [
+      0.902,
+      0.473,
+      0.9526,
+      0.4975
+     ],
+     [
+      0.8452,
+      0.1928,
+      0.8901,
+      0.2173
+     ]
+    ]
+   },
+   {
+    "file": "terso_sabcs26_p9_table.png",
+    "check": "Brunet et al., SABCS 2026, Table 2, G≥3 columns at 60 mg summed over the three partners (all-cause, N = 109). Check: neutropenia 35 + 16 + 10 = 61 (56.0%); diarrhea 0 + 0 + 4 = 4 (3.7%); nausea 0 + 0 + 1 = 1 (0.9%); fatigue 1 + 1 + 1 = 3 (2.8%); hyperglycemia, stomatitis and rash 0.",
+    "boxes": [
+     [
+      0.29,
+      0.2177,
+      0.335,
+      0.2558
+     ],
+     [
+      0.55,
+      0.2177,
+      0.59,
+      0.2558
+     ],
+     [
+      0.805,
+      0.2177,
+      0.85,
+      0.2558
+     ],
+     [
+      0.29,
+      0.258,
+      0.335,
+      0.2955
+     ],
+     [
+      0.55,
+      0.258,
+      0.59,
+      0.2955
+     ],
+     [
+      0.805,
+      0.258,
+      0.85,
+      0.2955
+     ],
+     [
+      0.29,
+      0.2977,
+      0.335,
+      0.3347
+     ],
+     [
+      0.55,
+      0.2977,
+      0.59,
+      0.3347
+     ],
+     [
+      0.805,
+      0.2977,
+      0.85,
+      0.3347
+     ],
+     [
+      0.29,
+      0.3369,
+      0.335,
+      0.3744
+     ],
+     [
+      0.55,
+      0.3369,
+      0.59,
+      0.3744
+     ],
+     [
+      0.805,
+      0.3369,
+      0.85,
+      0.3744
+     ],
+     [
+      0.29,
+      0.3756,
+      0.335,
+      0.4136
+     ],
+     [
+      0.55,
+      0.3756,
+      0.59,
+      0.4136
+     ],
+     [
+      0.805,
+      0.3756,
+      0.85,
+      0.4136
+     ],
+     [
+      0.29,
+      0.777,
+      0.335,
+      0.813
+     ],
+     [
+      0.55,
+      0.777,
+      0.59,
+      0.813
+     ],
+     [
+      0.805,
+      0.777,
+      0.85,
+      0.813
+     ],
+     [
+      0.29,
+      0.8099,
+      0.335,
+      0.8435
+     ],
+     [
+      0.55,
+      0.8099,
+      0.59,
+      0.8435
+     ],
+     [
+      0.805,
+      0.8099,
+      0.85,
+      0.8435
+     ]
+    ]
+   },
+   {
+    "file": "snv4818_poster_table2_safety.jpg",
+    "check": "SNV4818 poster, Table 2 (all-cause; the number after the slash is grade 3 or higher). Check: any grade 3+ TEAE 16 (39%) monotherapy and 1 (5%, 1/21 = 4.8) with fulvestrant; hyperglycemia 3 (7%, 3/41 = 7.3) and 1 (5%, 1/21 = 4.8); rash 0 and 0; stomatitis 0 and 0.",
+    "boxes": [
+     [
+      0.3754,
+      0.3753,
+      0.4863,
+      0.4067
+     ],
+     [
+      0.5842,
+      0.3768,
+      0.6758,
+      0.4082
+     ],
+     [
+      0.385,
+      0.5112,
+      0.47,
+      0.5562
+     ],
+     [
+      0.58,
+      0.5112,
+      0.68,
+      0.5562
+     ],
+     [
+      0.385,
+      0.5596,
+      0.47,
+      0.6045
+     ],
+     [
+      0.58,
+      0.5596,
+      0.68,
+      0.6045
+     ],
+     [
+      0.385,
+      0.6079,
+      0.47,
+      0.6528
+     ],
+     [
+      0.58,
+      0.6079,
+      0.68,
+      0.6528
+     ]
+    ]
+   },
+   {
+    "file": "snv4818_poster_safety_text.jpg",
+    "check": "SNV4818 poster, safety text. Check: monotherapy grade 3+ nausea 5%, diarrhea 0%, fatigue 0%; with fulvestrant grade 3+ nausea 0%, fatigue 0% (diarrhea not given). Neutropenia is not reported for either arm.",
+    "boxes": [
+     [
+      0.7242,
+      0.4225,
+      0.8254,
+      0.4502
+     ],
+     [
+      0.5442,
+      0.4667,
+      0.6358,
+      0.4929
+     ],
+     [
+      0.7417,
+      0.4652,
+      0.835,
+      0.4914
+     ],
+     [
+      0.0912,
+      0.5004,
+      0.1854,
+      0.5273
+     ],
+     [
+      0.5704,
+      0.5408,
+      0.67,
+      0.5678
+     ],
+     [
+      0.7417,
+      0.4652,
+      0.835,
+      0.4914
+     ],
+     [
+      0.4046,
+      0.5738,
+      0.4975,
+      0.6015
+     ]
+    ]
+   },
+   {
+    "file": "snv4818_poster_tableS1_traes.jpg",
+    "check": "SNV4818 poster, Supplementary Table 1. Check: grade 3+ treatment-related events 3 (7.3%) monotherapy and 1 (4.8%) with fulvestrant.",
+    "boxes": [
+     [
+      0.4,
+      0.5,
+      0.8,
+      0.58
+     ]
+    ]
    }
   ]
  },
@@ -747,5 +2019,157 @@
    "n_about": 12,
    "best_response": "no PR"
   }
+ },
+ "grade3_overall": {
+  "note": "Percent of patients with any grade 3 or higher adverse event. Treatment-related and all-cause are different measures; each source reports only what is shown.",
+  "categories": [
+   "Any grade 3+ event, treatment-related",
+   "Any grade 3+ event, all-cause"
+  ],
+  "series": [
+   {
+    "style": "zov_light",
+    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64)",
+    "values": [
+     35.9,
+     null
+    ],
+    "source": "relay_asco2025"
+   },
+   {
+    "style": "zov3",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62)",
+    "values": [
+     40,
+     null
+    ],
+    "source": "relay_jan2026"
+   },
+   {
+    "style": "ter3",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109)",
+    "values": [
+     63.3,
+     null
+    ],
+    "source": "zovega_framework"
+   },
+   {
+    "style": "snv",
+    "label": "SNV4818 + fulv (n = 21)",
+    "values": [
+     4.8,
+     4.8
+    ],
+    "source": "snv_poster"
+   },
+   {
+    "style": "snv_light",
+    "label": "SNV4818 monotherapy (n = 41)",
+    "values": [
+     7.3,
+     39.0
+    ],
+    "source": "snv_poster"
+   }
+  ]
+ },
+ "grade3_events": {
+  "note": "Percent of patients with each event at grade 3 or higher. Zovegalisib rows are treatment-related; tersolisib and SNV4818 rows are all-cause. null = not reported at grade 3+ in the source.",
+  "categories": [
+   "Hyperglycemia, grade 3+",
+   "Rash, grade 3+",
+   "Stomatitis, grade 3+",
+   "Diarrhea, grade 3+",
+   "Nausea, grade 3+",
+   "Fatigue, grade 3+",
+   "Neutropenia, grade 3+"
+  ],
+  "series": [
+   {
+    "style": "zov2",
+    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60; related)",
+    "values": [
+     8,
+     2,
+     0,
+     3,
+     2,
+     5,
+     null
+    ],
+    "source": "relay_jan2026"
+   },
+   {
+    "style": "zov_light",
+    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64; related)",
+    "values": [
+     3.1,
+     1.6,
+     0,
+     3.1,
+     1.6,
+     9.4,
+     null
+    ],
+    "source": "relay_asco2025"
+   },
+   {
+    "style": "zov3",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62; related)",
+    "values": [
+     0,
+     7,
+     null,
+     7,
+     2,
+     3,
+     26
+    ],
+    "source": "relay_jan2026"
+   },
+   {
+    "style": "ter3",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; all-cause)",
+    "values": [
+     0,
+     0,
+     0,
+     3.7,
+     0.9,
+     2.8,
+     56.0
+    ],
+    "source": "zovega_framework"
+   },
+   {
+    "style": "snv",
+    "label": "SNV4818 + fulv (n = 21; all-cause)",
+    "values": [
+     4.8,
+     0,
+     0,
+     null,
+     0,
+     0,
+     null
+    ],
+    "source": "snv_poster"
+   },
+   {
+    "style": "snv_light",
+    "label": "SNV4818 monotherapy (n = 41; all-cause)",
+    "values": [
+     7.3,
+     0,
+     0,
+     0,
+     5,
+     0,
+     null
+    ],
+    "source": "snv_poster"
+   }
+  ]
  }
 }
