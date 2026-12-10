@@ -4,10 +4,11 @@ Built on the methods and chart style of
 [zovegalisib_vs_tersolisib_sabcs2026](https://github.com/AnzeGodicelj/ZOVEGA/tree/main/zovegalisib_vs_tersolisib_sabcs2026),
 with SNV4818 (RAE346) added from SABCS 2026 poster P1-4-25 (numbered P1-4-22 in the Novartis release; cutoff 26 May 2026).
 
-- `primary_data.json` is the single source of all primary data. Every row names its source.
+- `primary_data.json` is the single source of all primary data. Every row names its source, and its `screenshots` key lists the image and what to check for each dataset.
 - `three_asset_comparison.ipynb` reads that file, computes exact 95% CIs and Fisher tests, and draws the figures.
 - `three_asset_comparison.html` is the executed notebook, viewable without Python.
-- `figures/` holds the rendered figures; `poster_screenshots/` the SNV4818 poster pages the numbers were read from.
+- `source_screenshots/` holds every source image for all three assets. The notebook shows them before the code that uses each dataset, with what to check, so each plotted number can be verified against its source.
+- `figures/` holds the rendered figures.
 - `fonts/` holds Roboto Condensed (SIL Open Font License).
 
 Run: `pip install matplotlib scipy jupyter`, then `jupyter nbconvert --to notebook --execute --inplace three_asset_comparison.ipynb` from this folder.

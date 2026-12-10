@@ -1,13 +1,13 @@
 {
- "_readme": "Single source of primary data for three_asset_comparison.ipynb. Every row names its source id from 'sources'. x/n are patients; values in 'baseline' and 'safety' are % of patients; null = not reported.",
+ "_readme": "Single source of primary data for three_asset_comparison.ipynb. Every row names its source id from 'sources'. x/n are patients; values in 'baseline' and 'safety' are % of patients; null = not reported. 'screenshots' under each section lists the source images (in source_screenshots/) shown in the notebook before that section's code, with what to check in each.",
  "sources": {
   "zovega_framework": {
    "citation": "Zovegalisib vs tersolisib SABCS 2026 comparison (data tables and the company posters it cites; poster cutoff 25 Sep 2026)",
    "url": "https://github.com/AnzeGodicelj/ZOVEGA/tree/main/zovegalisib_vs_tersolisib_sabcs2026"
   },
   "relay_jan2026": {
-   "citation": "Relay Therapeutics, zovegalisib + fulvestrant 400 mg BID fed update, Jan 2026 (via ZOVEGA comparison)",
-   "url": "https://github.com/AnzeGodicelj/ZOVEGA/tree/main/zovegalisib_vs_tersolisib_sabcs2026"
+   "citation": "Varkaris et al., ESMO TAT 2026 oral 90O, zovegalisib 400 mg BID fed + fulvestrant (data as of 13 Jan 2026)",
+   "url": "https://relaytx.com/wp-content/uploads/2026/03/Pres-90O_Varkaris-ESMO-TAT-2026_12mar2026_FINALr.pdf"
   },
   "relay_asco2025": {
    "citation": "Sammons et al., ASCO 2025 poster, zovegalisib (RLY-2608) + fulvestrant 600 mg BID fasted",
@@ -18,7 +18,7 @@
    "url": "https://github.com/AnzeGodicelj/ZOVEGA/tree/main/zovegalisib_vs_tersolisib_sabcs2026"
   },
   "snv_poster": {
-   "citation": "Yap et al., SABCS 2026 poster P1-4-25 (P1-4-22 in the Novartis release), SNV4818 first-in-human, cutoff 26 May 2026; tables and text",
+   "citation": "Yap et al., SABCS 2026 poster P1-4-25 (P1-4-22 in the Novartis release), presented 9 Dec 2026; data cutoff 26 May 2026; tables and text",
    "url": "https://sabcs.org/events/2026/poster-session-1-2/"
   },
   "snv_poster_read": {
@@ -35,7 +35,7 @@
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
    "label": "Zovegalisib 400 mg BID fed + fulv",
-   "detail": "confirmed, Jan 2026",
+   "detail": "confirmed, ESMO TAT 2026",
    "x": 15,
    "n": 35,
    "confirmed": true,
@@ -45,7 +45,7 @@
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
    "label": "Zovegalisib 400 mg BID fed + fulv, 2L only",
-   "detail": "as reported, Jan 2026",
+   "detail": "as reported, ESMO TAT 2026",
    "x": 11,
    "n": 21,
    "confirmed": false,
@@ -65,7 +65,7 @@
    "group": "With fulvestrant alone (doublet)",
    "style": "snv",
    "label": "SNV4818 60-140 mg QD + fulv",
-   "detail": "confirmed, May 2026",
+   "detail": "confirmed, SABCS 2026",
    "x": 6,
    "n": 11,
    "confirmed": true,
@@ -125,7 +125,7 @@
    "group": "Monotherapy",
    "style": "snv_light",
    "label": "SNV4818 40-180 mg daily, all tumour types",
-   "detail": "confirmed, May 2026",
+   "detail": "confirmed, SABCS 2026",
    "x": 5,
    "n": 35,
    "confirmed": true,
@@ -221,7 +221,7 @@
      71.7,
      48.3
     ],
-    "source": "zovega_framework"
+    "source": "relay_jan2026"
    },
    {
     "style": "zov3",
@@ -279,11 +279,11 @@
     "values": [
      43,
      8,
-     null,
-     null,
-     null
+     8,
+     2,
+     8
     ],
-    "source": "zovega_framework"
+    "source": "relay_jan2026"
    },
    {
     "style": "zov_light",
@@ -355,7 +355,7 @@
    "x": 12,
    "n": 19,
    "filled": true,
-   "source": "zovega_framework"
+   "source": "relay_jan2026"
   },
   {
    "block": "Zovegalisib + fulv, 400 mg BID fed",
@@ -364,7 +364,7 @@
    "x": 3,
    "n": 12,
    "filled": false,
-   "source": "zovega_framework"
+   "source": "relay_jan2026"
   },
   {
    "block": "Zovegalisib + atirmociclib + fulv",
@@ -577,5 +577,141 @@
    },
    "dlt": "1 patient, grade 2 maculopapular rash at 140 mg QD monotherapy"
   }
- }
+ },
+ "screenshots": {
+  "orr": [
+   {
+    "file": "relay_esmo_tat_slide8_orr.png",
+    "check": "Varkaris et al., ESMO TAT 2026, slide 8. Check: zovegalisib 400 mg BID fed + fulv ORR 15/35 (42.9%; CI 26.3 to 60.6), confirmed; 2L only 52.4% of N = 21, i.e. 11/21."
+   },
+   {
+    "file": "relay_asco2025_waterfall_pfs.png",
+    "check": "Relay, ASCO 2025 poster, Figure 4. Check: zovegalisib 600 mg BID fasted + fulv ORR 12/31 (38.7%)."
+   },
+   {
+    "file": "snv4818_poster_methods_cutoff.jpg",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Methods. Check: data cutoff 26 May 2026 (poster presented 9 Dec 2026)."
+   },
+   {
+    "file": "snv4818_poster_doses.jpg",
+    "check": "Same poster, Results 1 of 12. Check: fulvestrant doses 60 mg QD (8), 100 mg QD (11), 140 mg QD (2); monotherapy 40 mg QD to 180 mg QD."
+   },
+   {
+    "file": "snv4818_poster_efficacy_text.jpg",
+    "check": "Same poster, Results 6 of 12. Check: fulvestrant 6 confirmed PR of 11 evaluable (55%); monotherapy 5 confirmed PR of 35 (14%), 1 unconfirmed."
+   },
+   {
+    "file": "relay_deck_s16_orr.png",
+    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: zovegalisib + atirmociclib + fulv ORR 15/34, all responses."
+   },
+   {
+    "file": "relay_deck_s16_footnote.png",
+    "check": "Same slide, footnote. Check: 'ORR includes 2 unconfirmed PR', so 13/34 confirmed."
+   },
+   {
+    "file": "terso_sabcs26_p11_table.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Figure 4 table (cutoff 25 Sep 2026). Check: tersolisib 60 mg triplets 18/70, all responses."
+   },
+   {
+    "file": "terso_sabcs26_p11_footnote.png",
+    "check": "Same poster, Figure 4 footnote. Check: 3 of the 18 responses at 60 mg are unconfirmed, so 15/70 confirmed."
+   }
+  ],
+  "baseline": [
+   {
+    "file": "relay_esmo_tat_slide6_baseline.png",
+    "check": "Varkaris et al., ESMO TAT 2026, slide 6. Check: zovegalisib + fulv 400 mg BID fed, n = 60: prior CDK4/6i 98.3, fulvestrant or SERD 43.3, chemo/ADC 18.3, visceral 71.7, prediabetes or diabetes 48.3."
+   },
+   {
+    "file": "relay_deck_s14_baseline.png",
+    "check": "Relay triplet deck, 27 Apr 2026, slide 14. Check: n = 62: prior CDK4/6i 95.2, fulvestrant or SERD 58.1, chemo/ADC 29.0, 3+ lines 21.0, visceral 62.9, prediabetes or diabetes 46.8; median 2 prior lines."
+   },
+   {
+    "file": "terso_sabcs26_p6_baseline.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 1. Check: tersolisib 60 mg triplets, n = 109 (three partner columns combined): prior CDK4/6i 63.2, SERD 34.5, chemo 8.1, 3+ lines 0, visceral 60.2, prediabetes or diabetes 51.6."
+   },
+   {
+    "file": "snv4818_poster_baseline.jpg",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 1. Check: SNV4818 + fulv n = 21: prediabetes 9 (43%), diabetes 0; median 1 prior line (1 to 3); H1047X 52%, E542X/E545X 19%, double/other 29%. Prior CDK4/6i 100% is on the doses page above; prior fulvestrant or SERD 28.6% is from the abstract text only (no screenshot)."
+   }
+  ],
+  "safety": [
+   {
+    "file": "relay_esmo_tat_slide10_traes.png",
+    "check": "Varkaris et al., ESMO TAT 2026, slide 10. Check: zovegalisib + fulv 400 mg BID fed, n = 60, treatment-related: hyperglycemia 43% (grade 3 8%), rash 8% (grade 3 2%), stomatitis 8%."
+   },
+   {
+    "file": "relay_asco2025_safety_table.png",
+    "check": "Relay, ASCO 2025 poster, Table 2, 600 mg BID column (N = 64). Check: hyperglycemia 51.6 / 3.1, rash 12.5 / 1.6, stomatitis 4.7."
+   },
+   {
+    "file": "relay_deck_s18_table.png",
+    "check": "Relay triplet deck, 27 Apr 2026, slide 18. Check: n = 62, treatment-related: hyperglycemia 23 / 0, rash 34 / 7; stomatitis not listed (below 15%), plotted as n.r."
+   },
+   {
+    "file": "terso_sabcs26_p9_table.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Table 2, 60 mg columns summed over partners (N = 109). Check: hyperglycemia 21/109 = 19.3% (grade 3 0), rash 10/109 = 9.2% (grade 3 0), stomatitis 19/109 = 17.4%."
+   },
+   {
+    "file": "snv4818_poster_table2_safety.jpg",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Table 2. Check: hyperglycemia 7 (33%) / 1 (5%) with fulvestrant, 8 (20%) / 3 (7%) monotherapy; rash 4 (19%) / 0 and 6 (15%) / 0; stomatitis 3 (14%) and 2 (5%)."
+   },
+   {
+    "file": "snv4818_poster_safety_text.jpg",
+    "check": "Same poster, Results 3 of 12. Check: DLT of grade 2 rash at 140 mg QD; treatment-related grade 3+ 3/41 and 1/21."
+   },
+   {
+    "file": "snv4818_poster_tableS1_traes.jpg",
+    "check": "Same poster, Supplementary Table 1. Check: treatment-related events 26 (63.4%) and 15 (71.4%); grade 3+ 3 (7.3%) and 1 (4.8%)."
+   }
+  ],
+  "mutation": [
+   {
+    "file": "relay_esmo_tat_slide8_rows.png",
+    "check": "Varkaris et al., ESMO TAT 2026, slide 8, per-patient rows. Check: PR in 12 of 19 kinase (K) and 3 of 12 non-kinase (NK) columns."
+   },
+   {
+    "file": "relay_deck_s16_mutation_rows.png",
+    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: kinase 44% (8/18), non-kinase 44% (7/16)."
+   },
+   {
+    "file": "terso_sabcs26_p10_ctdna_waterfall.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Figure 3: ctDNA waterfall with each patient's PIK3CA domain and best response underneath."
+   },
+   {
+    "file": "terso_sabcs26_p10_ctdna_tiles.png",
+    "check": "Same figure, enlarged tile rows. Check (counted in the ZOVEGA comparison): responses in 26 of 46 kinase and 11 of 42 helical patients."
+   },
+   {
+    "file": "snv4818_poster_waterfall.jpg",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2. Check, reading the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X."
+   },
+   {
+    "file": "snv4818_poster_swimmer_pfs.jpg",
+    "check": "Same poster, Figure 3. Cross-check of the fulvestrant cohort: rows with measurable disease (Y) show HX 4 cPR + 1 SD, DM 2 cPR + 3 SD, EX 1 SD."
+   },
+   {
+    "file": "synnovation_WO2023205680_tableA.png",
+    "check": "WO2023205680 (Synnovation), Table A, context only (not plotted): example compounds active in T47D H1047R cells, inactive in MCF7 E545K cells."
+   }
+  ],
+  "snv4818_poster": [
+   {
+    "file": "snv4818_poster_swimmer_pfs.jpg",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Results 8 of 12. Check: 6-month PFS rate 47.9% (29.6 to 64.1) monotherapy, 78.8% (38.1 to 94.3) with fulvestrant."
+   },
+   {
+    "file": "snv4818_poster_pk_ctdna.jpg",
+    "check": "Same poster, Results 9 of 12. Check: half-life above 60 hours; ctDNA 50%+ fall 23/36 and 16/18; clearance 7/36 and 11/18."
+   },
+   {
+    "file": "snv4818_poster_conclusions.jpg",
+    "check": "Same poster, key findings and conclusions."
+   }
+  ]
+ },
+ "no_screenshot": [
+  "Tersolisib + fulvestrant 11/31 (ASCO 2026 abstract 1072): cited from the abstract text in the ZOVEGA comparison; no screenshot exists.",
+  "SNV4818 + fulvestrant prior fulvestrant or SERD 28.6%: SABCS abstract text only; not on the poster."
+ ]
 }
