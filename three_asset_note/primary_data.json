@@ -1984,6 +1984,464 @@
      ]
     ]
    }
+  ],
+  "comment_checks": [
+   {
+    "file": "terso_sabcs26_p11_orr.png",
+    "check": "Brunet et al., SABCS 2026 poster P5-10-15, Figure 4 (cutoff 25 Sep 2026). ORR row: responders 25, 2, 15, 20 = 62 of 191 at all doses and 8, 1, 5, 4 = 18 of 70 at 60 mg. Under each bar the tiles give best response (BOR), prior lines (Prior LOT), prior CDK4/6 inhibitor (grey = none) and prior fulvestrant. The per-patient table in 7b is read from these tiles.",
+    "boxes": [
+     [
+      0.068,
+      0.278,
+      0.875,
+      0.298
+     ],
+     [
+      0.06,
+      0.695,
+      0.887,
+      0.775
+     ]
+    ]
+   },
+   {
+    "file": "terso_sabcs26_p11_tiles_zoom.png",
+    "check": "The same tile rows enlarged, one strip per cohort (derived from the screenshot above, nothing added except the red boxes). Each red box is one patient with a grey 'Prior CDK4/6i' tile, i.e. CDK4/6-naive: 16 + 16 + 12 + 10 = 54. Responders are the olive (PR), bright green (uPR) and yellow (CR) tiles in the top row: 18 of the 54 boxed patients.",
+    "boxes": [
+     [
+      0.3305,
+      0.0478,
+      0.3416,
+      0.2421
+     ],
+     [
+      0.3575,
+      0.0478,
+      0.3693,
+      0.2421
+     ],
+     [
+      0.4657,
+      0.0478,
+      0.4775,
+      0.2421
+     ],
+     [
+      0.4792,
+      0.0478,
+      0.491,
+      0.2421
+     ],
+     [
+      0.5063,
+      0.0478,
+      0.518,
+      0.2421
+     ],
+     [
+      0.5333,
+      0.0478,
+      0.5451,
+      0.2421
+     ],
+     [
+      0.588,
+      0.0478,
+      0.5992,
+      0.2421
+     ],
+     [
+      0.6015,
+      0.0478,
+      0.6127,
+      0.2421
+     ],
+     [
+      0.6827,
+      0.0478,
+      0.6944,
+      0.2421
+     ],
+     [
+      0.7232,
+      0.0478,
+      0.7344,
+      0.2421
+     ],
+     [
+      0.7368,
+      0.0478,
+      0.7485,
+      0.2421
+     ],
+     [
+      0.7503,
+      0.0478,
+      0.7621,
+      0.2421
+     ],
+     [
+      0.7909,
+      0.0478,
+      0.8026,
+      0.2421
+     ],
+     [
+      0.872,
+      0.0478,
+      0.8838,
+      0.2421
+     ],
+     [
+      0.8855,
+      0.0478,
+      0.8973,
+      0.2421
+     ],
+     [
+      0.9267,
+      0.0478,
+      0.9379,
+      0.2421
+     ],
+     [
+      0.127,
+      0.2978,
+      0.1388,
+      0.4921
+     ],
+     [
+      0.1411,
+      0.2978,
+      0.1523,
+      0.4921
+     ],
+     [
+      0.1552,
+      0.2978,
+      0.1664,
+      0.4921
+     ],
+     [
+      0.1829,
+      0.2978,
+      0.194,
+      0.4921
+     ],
+     [
+      0.1964,
+      0.2978,
+      0.2076,
+      0.4921
+     ],
+     [
+      0.2105,
+      0.2978,
+      0.2217,
+      0.4921
+     ],
+     [
+      0.224,
+      0.2978,
+      0.2352,
+      0.4921
+     ],
+     [
+      0.2376,
+      0.2978,
+      0.2493,
+      0.4921
+     ],
+     [
+      0.2511,
+      0.2978,
+      0.2634,
+      0.4921
+     ],
+     [
+      0.2652,
+      0.2978,
+      0.277,
+      0.4921
+     ],
+     [
+      0.2793,
+      0.2978,
+      0.2905,
+      0.4921
+     ],
+     [
+      0.2928,
+      0.2978,
+      0.3046,
+      0.4921
+     ],
+     [
+      0.3069,
+      0.2978,
+      0.3181,
+      0.4921
+     ],
+     [
+      0.3205,
+      0.2978,
+      0.3322,
+      0.4921
+     ],
+     [
+      0.3616,
+      0.2978,
+      0.374,
+      0.4921
+     ],
+     [
+      0.3757,
+      0.2978,
+      0.3875,
+      0.4921
+     ],
+     [
+      0.1817,
+      0.5478,
+      0.1935,
+      0.7421
+     ],
+     [
+      0.2911,
+      0.5478,
+      0.3022,
+      0.7421
+     ],
+     [
+      0.3181,
+      0.5478,
+      0.3299,
+      0.7421
+     ],
+     [
+      0.3863,
+      0.5478,
+      0.3975,
+      0.7421
+     ],
+     [
+      0.4004,
+      0.5478,
+      0.4116,
+      0.7421
+     ],
+     [
+      0.414,
+      0.5478,
+      0.4251,
+      0.7421
+     ],
+     [
+      0.4957,
+      0.5478,
+      0.5074,
+      0.7421
+     ],
+     [
+      0.5092,
+      0.5478,
+      0.521,
+      0.7421
+     ],
+     [
+      0.5227,
+      0.5478,
+      0.5345,
+      0.7421
+     ],
+     [
+      0.5363,
+      0.5478,
+      0.548,
+      0.7421
+     ],
+     [
+      0.5909,
+      0.5478,
+      0.6027,
+      0.7421
+     ],
+     [
+      0.6592,
+      0.5478,
+      0.6709,
+      0.7421
+     ],
+     [
+      0.1405,
+      0.7978,
+      0.1523,
+      0.9921
+     ],
+     [
+      0.2093,
+      0.7978,
+      0.2205,
+      0.9921
+     ],
+     [
+      0.2499,
+      0.7978,
+      0.2617,
+      0.9921
+     ],
+     [
+      0.2775,
+      0.7978,
+      0.2887,
+      0.9921
+     ],
+     [
+      0.2911,
+      0.7978,
+      0.3022,
+      0.9921
+     ],
+     [
+      0.4004,
+      0.7978,
+      0.4116,
+      0.9921
+     ],
+     [
+      0.5227,
+      0.7978,
+      0.5345,
+      0.9921
+     ],
+     [
+      0.5639,
+      0.7978,
+      0.5757,
+      0.9921
+     ],
+     [
+      0.5909,
+      0.7978,
+      0.6027,
+      0.9921
+     ],
+     [
+      0.6733,
+      0.7978,
+      0.685,
+      0.9921
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s14_baseline.png",
+    "check": "Relay triplet deck, slide 14 (n = 62). Check: prior CDK4/6 inhibitor 95.2%, prior fulvestrant or SERD 58.1%.",
+    "boxes": [
+     [
+      0.5387,
+      0.4638,
+      0.5829,
+      0.483
+     ],
+     [
+      0.5387,
+      0.5333,
+      0.5829,
+      0.5525
+     ],
+     [
+      0.5392,
+      0.7056,
+      0.5829,
+      0.7256
+     ],
+     [
+      0.5387,
+      0.7751,
+      0.5829,
+      0.7951
+     ],
+     [
+      0.5387,
+      0.8107,
+      0.5829,
+      0.8299
+     ],
+     [
+      0.5392,
+      0.8447,
+      0.5829,
+      0.8646
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s16_orr.png",
+    "check": "Relay triplet deck, slide 16. Check: ORR 15/34 (44%) including 2 unconfirmed, so 13/34 (38%) confirmed. The texted '40%' sits between the two.",
+    "boxes": [
+     [
+      0.465,
+      0.2433,
+      0.5346,
+      0.2648
+     ],
+     [
+      0.4817,
+      0.3033,
+      0.5183,
+      0.3225
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s15_pk.png",
+    "check": "Relay triplet deck, slide 15. Check: about 2.5x higher zovegalisib exposure with atirmociclib; all triplet doses shown (100, 150, 200 mg) are with atirmociclib 300 mg BID and sit above IC80.",
+    "boxes": [
+     [
+      0.145,
+      0.475,
+      0.3,
+      0.545
+     ],
+     [
+      0.875,
+      0.76,
+      0.99,
+      0.85
+     ]
+    ]
+   },
+   {
+    "file": "relay_deck_s18_table.png",
+    "check": "Relay triplet deck, slide 18. Check: grade 3+ neutropenia 26%.",
+    "boxes": [
+     [
+      0.9071,
+      0.4034,
+      0.9417,
+      0.421
+     ]
+    ]
+   },
+   {
+    "file": "terso_sabcs26_p9_safety.png",
+    "check": "Brunet et al., SABCS 2026, Table 2. Check grade 3+ neutropenia at 60 mg: 35 (70), 16 (70), 10 (28) = 61/109, against all doses 78 + 36 + 23 = 137/282. Dose reductions at 60 mg 3 + 0 + 6 = 9/109 against all doses 18 + 9 + 15 = 42/282; discontinuations 0 + 0 + 1 = 1/109 against 3 + 0 + 8 = 11/282.",
+    "boxes": [
+     [
+      0.166,
+      0.28,
+      0.76,
+      0.308
+     ],
+     [
+      0.166,
+      0.777,
+      0.76,
+      0.833
+     ]
+    ]
+   }
   ]
  },
  "no_screenshot": [
@@ -2171,5 +2629,1719 @@
     "source": "snv_poster"
    }
   ]
+ },
+ "tersolisib_waterfall_patients": {
+  "note": "One row per bar of Figure 4 of the tersolisib SABCS 2026 poster (178 patients with a bar; the poster's ORR table uses 191, so 13 patients without a post-baseline scan have no bar). Read from the image by pixel colour: best response tile, bar colour (dose), 'Prior CDK4/6i' tile (grey = none) and 'Prior Fulvestrant' tile (black = yes); 'Prior LOT' digit read by OCR. dose null = bar at about 0% change, colour not readable (all 14 are non-responders).",
+  "columns": [
+   "panel",
+   "order",
+   "best_response",
+   "dose_mg",
+   "prior_cdk46",
+   "prior_fulvestrant",
+   "prior_lines"
+  ],
+  "rows": [
+   [
+    "P1 palbociclib",
+    0,
+    "PD",
+    60,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    1,
+    "PD",
+    60,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    2,
+    "PD",
+    60,
+    "abema+ribo",
+    false,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    3,
+    "SD",
+    40,
+    "ribo",
+    false,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    4,
+    "PD",
+    80,
+    "abema",
+    false,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    5,
+    "SD24",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    6,
+    "SD",
+    100,
+    "abema+ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    7,
+    "SD",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    8,
+    "PD",
+    40,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    9,
+    "SD24",
+    null,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    10,
+    "SD24",
+    null,
+    "ribo",
+    false,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    11,
+    "SD24",
+    null,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    12,
+    "SD24",
+    null,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    13,
+    "SD24",
+    null,
+    "palbo+ribo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    14,
+    "SD24",
+    40,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    15,
+    "PD",
+    40,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    16,
+    "SD24",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    17,
+    "SD24",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    18,
+    "SD",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    19,
+    "SD24",
+    100,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    20,
+    "PD",
+    80,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    21,
+    "SD24",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    22,
+    "SD24",
+    100,
+    "abema+ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    23,
+    "SD",
+    40,
+    "abema",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    24,
+    "SD24",
+    60,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    25,
+    "SD24",
+    80,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    26,
+    "SD24",
+    40,
+    "none",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    27,
+    "SD",
+    100,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    28,
+    "SD24",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    29,
+    "SD24",
+    60,
+    "abema+ribo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    30,
+    "uPR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    31,
+    "SD",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    32,
+    "SD24",
+    80,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    33,
+    "SD",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    34,
+    "SD24",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    35,
+    "SD24",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    36,
+    "SD24",
+    100,
+    "abema+ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    37,
+    "PR",
+    100,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    38,
+    "PR",
+    80,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    39,
+    "PR",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    40,
+    "PR",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    41,
+    "uPR",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    42,
+    "PR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    43,
+    "SD24",
+    40,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    44,
+    "SD",
+    80,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    45,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    46,
+    "PR",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    47,
+    "PR",
+    80,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    48,
+    "PR",
+    100,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    49,
+    "PR",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    50,
+    "PR",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    51,
+    "PR",
+    100,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    52,
+    "PR",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    53,
+    "PR",
+    60,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    54,
+    "PR",
+    40,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    55,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    56,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    57,
+    "PR",
+    80,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    58,
+    "PR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    59,
+    "PR",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 palbociclib",
+    60,
+    "PR",
+    60,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    61,
+    "PR",
+    80,
+    "abema",
+    false,
+    2
+   ],
+   [
+    "P1 palbociclib",
+    62,
+    "PR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 palbociclib",
+    63,
+    "SD24",
+    80,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    64,
+    "PD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P2 palbociclib",
+    65,
+    "SD",
+    60,
+    "none",
+    true,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    66,
+    "SD",
+    null,
+    "none",
+    false,
+    2
+   ],
+   [
+    "P2 palbociclib",
+    67,
+    "SD",
+    null,
+    "abema",
+    true,
+    2
+   ],
+   [
+    "P2 palbociclib",
+    68,
+    "SD",
+    null,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    69,
+    "SD",
+    null,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    70,
+    "SD",
+    100,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    71,
+    "SD",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    72,
+    "SD",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    73,
+    "SD24",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P2 palbociclib",
+    74,
+    "SD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P2 palbociclib",
+    75,
+    "SD",
+    100,
+    "none",
+    false,
+    2
+   ],
+   [
+    "P2 palbociclib",
+    76,
+    "SD",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    77,
+    "SD",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P2 palbociclib",
+    78,
+    "SD",
+    60,
+    "none",
+    false,
+    2
+   ],
+   [
+    "P2 palbociclib",
+    79,
+    "SD",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    80,
+    "SD",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    81,
+    "uPR",
+    100,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P2 palbociclib",
+    82,
+    "PR",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    83,
+    "PD",
+    60,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    84,
+    "PD",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    85,
+    "PD",
+    100,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    86,
+    "PD",
+    20,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    87,
+    "PD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    88,
+    "SD",
+    60,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    89,
+    "SD",
+    100,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    90,
+    "PD",
+    40,
+    "abema",
+    true,
+    2
+   ],
+   [
+    "P1 ribociclib",
+    91,
+    "PD",
+    100,
+    "abema",
+    false,
+    2
+   ],
+   [
+    "P1 ribociclib",
+    92,
+    "PD",
+    40,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 ribociclib",
+    93,
+    "SD",
+    100,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    94,
+    "SD",
+    20,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    95,
+    "SD",
+    null,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    96,
+    "SD",
+    null,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    97,
+    "SD",
+    80,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    98,
+    "SD24",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    99,
+    "SD24",
+    60,
+    "abema",
+    false,
+    2
+   ],
+   [
+    "P1 ribociclib",
+    100,
+    "SD",
+    100,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    101,
+    "SD",
+    60,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    102,
+    "SD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    103,
+    "SD",
+    80,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    104,
+    "SD",
+    100,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    105,
+    "SD",
+    80,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    106,
+    "SD",
+    60,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    107,
+    "SD",
+    60,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    108,
+    "PR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    109,
+    "PR",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    110,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    111,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    112,
+    "SD24",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    113,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    114,
+    "PR",
+    100,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    115,
+    "uPR",
+    80,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 ribociclib",
+    116,
+    "PR",
+    40,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    117,
+    "uPR",
+    60,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    118,
+    "PR",
+    60,
+    "abema+palbo",
+    true,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    119,
+    "PR",
+    100,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    120,
+    "PR",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    121,
+    "PR",
+    60,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    122,
+    "PR",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 ribociclib",
+    123,
+    "SD",
+    100,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 ribociclib",
+    124,
+    "CR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    125,
+    "PD",
+    40,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    126,
+    "PD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    127,
+    "PD",
+    40,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    128,
+    "SD24",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    129,
+    "SD",
+    null,
+    "abema+palbo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    130,
+    "PD",
+    null,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    131,
+    "SD",
+    null,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    132,
+    "SD",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    133,
+    "SD",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    134,
+    "SD24",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    135,
+    "SD",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    136,
+    "SD",
+    100,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    137,
+    "SD",
+    100,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    138,
+    "SD",
+    60,
+    "abema+palbo+ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    139,
+    "SD",
+    40,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    140,
+    "SD",
+    40,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    141,
+    "SD24",
+    40,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    142,
+    "PD",
+    40,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    143,
+    "SD",
+    60,
+    "ribo",
+    false,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    144,
+    "SD",
+    60,
+    "abema+ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    145,
+    "SD",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    146,
+    "SD",
+    60,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    147,
+    "SD",
+    40,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    148,
+    "SD",
+    60,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    149,
+    "SD",
+    60,
+    "abema",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    150,
+    "SD",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    151,
+    "SD",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    152,
+    "SD24",
+    40,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    153,
+    "SD24",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    154,
+    "SD24",
+    60,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    155,
+    "SD",
+    100,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    156,
+    "uPR",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    157,
+    "uPR",
+    40,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    158,
+    "SD",
+    60,
+    "ribo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    159,
+    "uPR",
+    40,
+    "none",
+    false,
+    0
+   ],
+   [
+    "P1 abemaciclib",
+    160,
+    "uPR",
+    100,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    161,
+    "SD24",
+    40,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    162,
+    "PR",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    163,
+    "PR",
+    40,
+    "palbo",
+    true,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    164,
+    "uPR",
+    40,
+    "palbo",
+    false,
+    2
+   ],
+   [
+    "P1 abemaciclib",
+    165,
+    "uPR",
+    100,
+    "none",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    166,
+    "PR",
+    100,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    167,
+    "PR",
+    60,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    168,
+    "PR",
+    100,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    169,
+    "PR",
+    100,
+    "palbo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    170,
+    "PR",
+    60,
+    "ribo",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    171,
+    "uPR",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    172,
+    "PR",
+    100,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    173,
+    "PR",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    174,
+    "PR",
+    40,
+    "abema",
+    true,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    175,
+    "PR",
+    40,
+    "ribo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    176,
+    "uPR",
+    60,
+    "palbo",
+    false,
+    1
+   ],
+   [
+    "P1 abemaciclib",
+    177,
+    "CR",
+    40,
+    "palbo",
+    true,
+    2
+   ]
+  ],
+  "poster_table_check": {
+   "P1 palbociclib": [
+    25,
+    67,
+    8,
+    21
+   ],
+   "P2 palbociclib": [
+    2,
+    19,
+    1,
+    11
+   ],
+   "P1 ribociclib": [
+    15,
+    44,
+    5,
+    15
+   ],
+   "P1 abemaciclib": [
+    20,
+    61,
+    4,
+    23
+   ]
+  },
+  "source": "zovega_framework"
+ },
+ "comment_checks": {
+  "note": "Numbers used to test the texted comments of 11 Dec 2026.",
+  "zovega_triplet": {
+   "orr_all": [
+    15,
+    34
+   ],
+   "orr_confirmed": [
+    13,
+    34
+   ],
+   "prior_cdk46_pct": 95.2,
+   "prior_serd_pct": 58.1,
+   "n_baseline": 62,
+   "g3_neutropenia_pct": 26,
+   "atirmociclib_dose": "300 mg BID",
+   "ddi_fold": 2.5,
+   "triplet_zovega_dose_mg_bid": 150,
+   "doublet_phase3_dose_mg_bid": 400,
+   "source": "relay_jan2026"
+  },
+  "tersolisib_table": {
+   "orr_60mg": [
+    18,
+    70
+   ],
+   "orr_all_doses": [
+    62,
+    191
+   ],
+   "g3_neutropenia_60mg": [
+    61,
+    109
+   ],
+   "g3_neutropenia_all_doses": [
+    137,
+    282
+   ],
+   "g3_neutropenia_by_partner_60mg": {
+    "palbociclib": [
+     35,
+     50
+    ],
+    "ribociclib": [
+     16,
+     23
+    ],
+    "abemaciclib": [
+     10,
+     36
+    ]
+   },
+   "dose_reduction_60mg": [
+    9,
+    109
+   ],
+   "dose_reduction_all_doses": [
+    42,
+    282
+   ],
+   "discontinuation_60mg": [
+    1,
+    109
+   ],
+   "discontinuation_all_doses": [
+    11,
+    282
+   ],
+   "source": "zovega_framework"
+  }
  }
 }
