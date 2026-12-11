@@ -38,102 +38,112 @@
   {
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
-   "label": "Zovegalisib 400 mg BID fed + fulv",
+   "label": "Zovegalisib 400 mg BID fed + fulv [RP3D]",
    "detail": "confirmed per Relay release, ESMO TAT 2026",
    "x": 15,
    "n": 35,
    "confirmed": true,
-   "source": "relay_jan2026"
+   "source": "relay_jan2026",
+   "rp3d": "RP3D"
   },
   {
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
-   "label": "Zovegalisib 400 mg BID fed + fulv, 2L only",
+   "label": "Zovegalisib 400 mg BID fed + fulv, 2L only [RP3D]",
    "detail": "as reported, ESMO TAT 2026",
    "x": 11,
    "n": 21,
    "confirmed": false,
-   "source": "relay_jan2026"
+   "source": "relay_jan2026",
+   "rp3d": "RP3D"
   },
   {
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
-   "label": "Zovegalisib 600 mg BID fasted + fulv",
+   "label": "Zovegalisib 600 mg BID fasted + fulv [not RP3D]",
    "detail": "confirmed per Relay release, ASCO 2025",
    "x": 12,
    "n": 31,
    "confirmed": true,
-   "source": "relay_asco2025"
+   "source": "relay_asco2025",
+   "rp3d": "not RP3D"
   },
   {
    "group": "With fulvestrant alone (doublet)",
    "style": "snv",
-   "label": "SNV4818 60-140 mg QD + fulv",
+   "label": "SNV4818 60-140 mg QD + fulv [no RP3D set]",
    "detail": "confirmed, SABCS 2026",
    "x": 6,
    "n": 11,
    "confirmed": true,
-   "source": "snv_poster"
+   "source": "snv_poster",
+   "rp3d": "no RP3D set"
   },
   {
    "group": "With fulvestrant alone (doublet)",
    "style": "ter2",
-   "label": "Tersolisib + fulv",
+   "label": "Tersolisib + fulv [mixed doses, not RP3D-specific]",
    "detail": "as reported, ASCO 2026",
    "x": 11,
    "n": 31,
    "confirmed": false,
-   "source": "lilly_asco2026"
+   "source": "lilly_asco2026",
+   "rp3d": "mixed doses, not RP3D-specific"
   },
   {
    "group": "With a CDK4/6 or CDK4 inhibitor + endocrine (triplet)",
    "style": "zov3",
-   "label": "Zovegalisib + atirmociclib + fulv",
+   "label": "Zovegalisib + atirmociclib + fulv [at or below potential RP3D]",
    "detail": "confirmed",
    "x": 13,
    "n": 34,
    "confirmed": true,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "at or below potential RP3D"
   },
   {
    "group": "With a CDK4/6 or CDK4 inhibitor + endocrine (triplet)",
    "style": "zov3",
-   "label": "Zovegalisib + atirmociclib + fulv",
+   "label": "Zovegalisib + atirmociclib + fulv [at or below potential RP3D]",
    "detail": "all responses",
    "x": 15,
    "n": 34,
    "confirmed": false,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "at or below potential RP3D"
   },
   {
    "group": "With a CDK4/6 or CDK4 inhibitor + endocrine (triplet)",
    "style": "ter3",
-   "label": "Tersolisib 60 mg + ET + CDK4/6i",
+   "label": "Tersolisib 60 mg + ET + CDK4/6i [RP3D]",
    "detail": "confirmed",
    "x": 15,
    "n": 70,
    "confirmed": true,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "RP3D"
   },
   {
    "group": "With a CDK4/6 or CDK4 inhibitor + endocrine (triplet)",
    "style": "ter3",
-   "label": "Tersolisib 60 mg + ET + CDK4/6i",
+   "label": "Tersolisib 60 mg + ET + CDK4/6i [RP3D]",
    "detail": "all responses",
    "x": 18,
    "n": 70,
    "confirmed": false,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "RP3D"
   },
   {
    "group": "Monotherapy",
    "style": "snv_light",
-   "label": "SNV4818 40-180 mg daily, all tumour types",
+   "label": "SNV4818 40-180 mg daily, all tumour types [no RP3D set]",
    "detail": "confirmed, SABCS 2026",
    "x": 5,
    "n": 35,
    "confirmed": true,
-   "source": "snv_poster"
+   "source": "snv_poster",
+   "rp3d": "no RP3D set"
   }
  ],
  "fisher_tests": [
@@ -249,7 +259,7 @@
   "series": [
    {
     "style": "zov2",
-    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60)",
+    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60) [RP3D]",
     "values": [
      98.3,
      43.3,
@@ -258,11 +268,12 @@
      71.7,
      48.3
     ],
-    "source": "relay_jan2026"
+    "source": "relay_jan2026",
+    "rp3d": "RP3D"
    },
    {
     "style": "zov3",
-    "label": "Zovegalisib + atirmociclib + fulv (n = 62; median 2 prior lines)",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62; median 2 prior lines) [at or below potential RP3D]",
     "values": [
      95.2,
      58.1,
@@ -271,11 +282,12 @@
      62.9,
      46.8
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "at or below potential RP3D"
    },
    {
     "style": "ter3",
-    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; median 1 prior line, at most 2 allowed)",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; median 1 prior line, at most 2 allowed) [RP3D]",
     "values": [
      63.4,
      34.7,
@@ -284,11 +296,12 @@
      59.9,
      51.4
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "RP3D"
    },
    {
     "style": "snv",
-    "label": "SNV4818 + fulv (n = 21; median 1 prior line, range 1 to 3)",
+    "label": "SNV4818 + fulv (n = 21; median 1 prior line, range 1 to 3) [no RP3D set]",
     "values": [
      100,
      28.6,
@@ -297,7 +310,8 @@
      null,
      42.9
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    }
   ]
  },
@@ -312,7 +326,7 @@
   "series": [
    {
     "style": "zov2",
-    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60; related)",
+    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60; related) [RP3D]",
     "values": [
      43,
      8,
@@ -320,11 +334,12 @@
      2,
      8
     ],
-    "source": "relay_jan2026"
+    "source": "relay_jan2026",
+    "rp3d": "RP3D"
    },
    {
     "style": "zov_light",
-    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64; related)",
+    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64; related) [not RP3D]",
     "values": [
      51.6,
      3.1,
@@ -332,11 +347,12 @@
      1.6,
      4.7
     ],
-    "source": "relay_asco2025"
+    "source": "relay_asco2025",
+    "rp3d": "not RP3D"
    },
    {
     "style": "zov3",
-    "label": "Zovegalisib + atirmociclib + fulv (n = 62; related)",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62; related) [at or below potential RP3D]",
     "values": [
      23,
      0,
@@ -344,11 +360,12 @@
      7,
      null
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "at or below potential RP3D"
    },
    {
     "style": "ter3",
-    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; all-cause)",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; all-cause) [RP3D]",
     "values": [
      19.3,
      0,
@@ -356,11 +373,12 @@
      0,
      17.4
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "RP3D"
    },
    {
     "style": "snv",
-    "label": "SNV4818 + fulv (n = 21; all-cause)",
+    "label": "SNV4818 + fulv (n = 21; all-cause) [no RP3D set]",
     "values": [
      33.3,
      4.8,
@@ -368,11 +386,12 @@
      0,
      14.3
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    },
    {
     "style": "snv_light",
-    "label": "SNV4818 monotherapy (n = 41; all-cause)",
+    "label": "SNV4818 monotherapy (n = 41; all-cause) [no RP3D set]",
     "values": [
      19.5,
      7.3,
@@ -380,118 +399,131 @@
      0,
      4.9
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    }
   ]
  },
  "mutation": [
   {
-   "block": "Zovegalisib + fulv, 400 mg BID fed",
+   "block": "Zovegalisib + fulv, 400 mg BID fed [RP3D]",
    "style": "zov2",
    "label": "kinase",
    "x": 12,
    "n": 19,
    "filled": true,
-   "source": "relay_jan2026"
+   "source": "relay_jan2026",
+   "rp3d": "RP3D"
   },
   {
-   "block": "Zovegalisib + fulv, 400 mg BID fed",
+   "block": "Zovegalisib + fulv, 400 mg BID fed [RP3D]",
    "style": "zov2",
    "label": "non-kinase",
    "x": 3,
    "n": 12,
    "filled": false,
-   "source": "relay_jan2026"
+   "source": "relay_jan2026",
+   "rp3d": "RP3D"
   },
   {
-   "block": "Zovegalisib + atirmociclib + fulv",
+   "block": "Zovegalisib + atirmociclib + fulv [at or below potential RP3D]",
    "style": "zov3",
    "label": "kinase",
    "x": 8,
    "n": 18,
    "filled": true,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "at or below potential RP3D"
   },
   {
-   "block": "Zovegalisib + atirmociclib + fulv",
+   "block": "Zovegalisib + atirmociclib + fulv [at or below potential RP3D]",
    "style": "zov3",
    "label": "non-kinase",
    "x": 7,
    "n": 16,
    "filled": false,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "at or below potential RP3D"
   },
   {
-   "block": "Tersolisib + ET + CDK4/6i, all doses (ctDNA subset)",
+   "block": "Tersolisib + ET + CDK4/6i, all doses (ctDNA subset) [mixed doses, not RP3D-specific]",
    "style": "ter_dark",
    "label": "kinase",
    "x": 26,
    "n": 46,
    "filled": true,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "mixed doses, not RP3D-specific"
   },
   {
-   "block": "Tersolisib + ET + CDK4/6i, all doses (ctDNA subset)",
+   "block": "Tersolisib + ET + CDK4/6i, all doses (ctDNA subset) [mixed doses, not RP3D-specific]",
    "style": "ter_dark",
    "label": "helical",
    "x": 11,
    "n": 42,
    "filled": false,
-   "source": "zovega_framework"
+   "source": "zovega_framework",
+   "rp3d": "mixed doses, not RP3D-specific"
   },
   {
-   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4) [no RP3D set]",
    "style": "snv",
    "label": "Non-helical (H1047X) alone",
    "x": 4,
    "n": 5,
    "filled": true,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   },
   {
-   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4) [no RP3D set]",
    "style": "snv_light",
    "label": "Double / other",
    "x": 2,
    "n": 5,
    "filled": true,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   },
   {
-   "block": "SNV4818 + fulv (poster Figures 2 to 4)",
+   "block": "SNV4818 + fulv (poster Figures 2 to 4) [no RP3D set]",
    "style": "snv",
    "label": "Helical (E542X/E545X) alone",
    "x": 0,
    "n": 1,
    "filled": false,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   },
   {
-   "block": "SNV4818 monotherapy, all tumour types",
+   "block": "SNV4818 monotherapy, all tumour types [no RP3D set]",
    "style": "snv",
    "label": "Non-helical (H1047X) alone",
    "x": 3,
    "n": 18,
    "filled": true,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   },
   {
-   "block": "SNV4818 monotherapy, all tumour types",
+   "block": "SNV4818 monotherapy, all tumour types [no RP3D set]",
    "style": "snv_light",
    "label": "Double / other",
    "x": 2,
    "n": 5,
    "filled": true,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   },
   {
-   "block": "SNV4818 monotherapy, all tumour types",
+   "block": "SNV4818 monotherapy, all tumour types [no RP3D set]",
    "style": "snv",
    "label": "Helical (E542X/E545X) alone",
    "x": 0,
    "n": 12,
    "filled": false,
-   "source": "snv_poster_read"
+   "source": "snv_poster_read",
+   "rp3d": "no RP3D set"
   }
  ],
  "snv4818_poster": {
@@ -2255,48 +2287,53 @@
   "series": [
    {
     "style": "zov_light",
-    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64)",
+    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64) [not RP3D]",
     "values": [
      35.9,
      null
     ],
-    "source": "relay_asco2025"
+    "source": "relay_asco2025",
+    "rp3d": "not RP3D"
    },
    {
     "style": "zov3",
-    "label": "Zovegalisib + atirmociclib + fulv (n = 62)",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62) [at or below potential RP3D]",
     "values": [
      40,
      null
     ],
-    "source": "relay_jan2026"
+    "source": "relay_jan2026",
+    "rp3d": "at or below potential RP3D"
    },
    {
     "style": "ter3",
-    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109)",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109) [RP3D]",
     "values": [
      63.3,
      null
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "RP3D"
    },
    {
     "style": "snv",
-    "label": "SNV4818 + fulv (n = 21)",
+    "label": "SNV4818 + fulv (n = 21) [no RP3D set]",
     "values": [
      4.8,
      4.8
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    },
    {
     "style": "snv_light",
-    "label": "SNV4818 monotherapy (n = 41)",
+    "label": "SNV4818 monotherapy (n = 41) [no RP3D set]",
     "values": [
      7.3,
      39.0
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    }
   ]
  },
@@ -2314,7 +2351,7 @@
   "series": [
    {
     "style": "zov2",
-    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60; related)",
+    "label": "Zovegalisib + fulv, 400 mg BID fed (n = 60; related) [RP3D]",
     "values": [
      8,
      2,
@@ -2324,11 +2361,12 @@
      5,
      null
     ],
-    "source": "relay_jan2026"
+    "source": "relay_jan2026",
+    "rp3d": "RP3D"
    },
    {
     "style": "zov_light",
-    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64; related)",
+    "label": "Zovegalisib + fulv, 600 mg BID fasted (n = 64; related) [not RP3D]",
     "values": [
      3.1,
      1.6,
@@ -2338,11 +2376,12 @@
      9.4,
      null
     ],
-    "source": "relay_asco2025"
+    "source": "relay_asco2025",
+    "rp3d": "not RP3D"
    },
    {
     "style": "zov3",
-    "label": "Zovegalisib + atirmociclib + fulv (n = 62; related)",
+    "label": "Zovegalisib + atirmociclib + fulv (n = 62; related) [at or below potential RP3D]",
     "values": [
      0,
      7,
@@ -2352,11 +2391,12 @@
      3,
      26
     ],
-    "source": "relay_jan2026"
+    "source": "relay_jan2026",
+    "rp3d": "at or below potential RP3D"
    },
    {
     "style": "ter3",
-    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; all-cause)",
+    "label": "Tersolisib 60 mg + ET + CDK4/6i (n = 109; all-cause) [RP3D]",
     "values": [
      0,
      0,
@@ -2366,11 +2406,12 @@
      2.8,
      56.0
     ],
-    "source": "zovega_framework"
+    "source": "zovega_framework",
+    "rp3d": "RP3D"
    },
    {
     "style": "snv",
-    "label": "SNV4818 + fulv (n = 21; all-cause)",
+    "label": "SNV4818 + fulv (n = 21; all-cause) [no RP3D set]",
     "values": [
      4.8,
      0,
@@ -2380,11 +2421,12 @@
      0,
      null
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    },
    {
     "style": "snv_light",
-    "label": "SNV4818 monotherapy (n = 41; all-cause)",
+    "label": "SNV4818 monotherapy (n = 41; all-cause) [no RP3D set]",
     "values": [
      7.3,
      0,
@@ -2394,7 +2436,8 @@
      0,
      null
     ],
-    "source": "snv_poster"
+    "source": "snv_poster",
+    "rp3d": "no RP3D set"
    }
   ]
  },
@@ -9307,5 +9350,52 @@
   "helical": "E542X/E545X",
   "non_helical": "H1047X",
   "double_other": "Double/other"
+ },
+ "rp3d_status": {
+  "note": "RP3D = the dose and schedule the sponsor is taking into Phase 3. Every regimen label in the figures carries one of these tags.",
+  "rows": [
+   {
+    "regimen": "Zovegalisib 400 mg BID fed + fulvestrant",
+    "status": "RP3D",
+    "basis": "ESMO TAT 2026 slides 6 and 8 label it '(RP2D)' and slide 12 says the Phase 3 ReDiscover-2 trial uses 400 mg BID fed.",
+    "files": "relay_esmo_tat_slide8_orr.png, relay_esmo_tat_slide12_conclusions.png"
+   },
+   {
+    "regimen": "Zovegalisib 600 mg BID fasted + fulvestrant",
+    "status": "not RP3D",
+    "basis": "The earlier recommended Phase 2 dose (ASCO 2025). Relay moved to 400 mg fed for Phase 3, saying exposure is comparable (ESMO TAT slide 5). Context only.",
+    "files": "relay_esmo_tat_slide5_pk_fed_fasted.png"
+   },
+   {
+    "regimen": "Zovegalisib + atirmociclib + fulvestrant (15/34; n = 62 safety)",
+    "status": "at or below potential RP3D",
+    "basis": "Slide 16: 'at or below possible Ph3 doses'. Relay's release: potential Phase 3 dose 150 mg BID, subject to regulatory feedback; 62 of 69 patients at or below it, no split by dose. So this cohort mixes the potential RP3D with lower doses, and the RP3D is not final.",
+    "files": "relay_deck_s16_orr.png, relay_deck_s15_pk.png"
+   },
+   {
+    "regimen": "Tersolisib 60 mg + ET + CDK4/6 inhibitor",
+    "status": "RP3D",
+    "basis": "Poster Figure 4 footnote: 'tersolisib 60 mg QD, the selected Phase 3 dose'.",
+    "files": "terso_sabcs26_p11_orr.png"
+   },
+   {
+    "regimen": "Tersolisib all doses (20 to 100 mg), including the ctDNA mutation subset and the 100 mg rows",
+    "status": "mixed doses, not RP3D-specific",
+    "basis": "Pools 60 mg with doses not taken forward. Context only.",
+    "files": "terso_sabcs26_p11_orr.png, terso_sabcs26_p10_ctdna_tiles.png"
+   },
+   {
+    "regimen": "Tersolisib + fulvestrant (11/31, ASCO 2026 abstract)",
+    "status": "mixed doses, not RP3D-specific",
+    "basis": "Cited from the abstract text via the ZOVEGA framework; I hold no breakdown by dose for this cohort, so it is not shown as RP3D.",
+    "files": "none (abstract text)"
+   },
+   {
+    "regimen": "SNV4818, all rows",
+    "status": "no RP3D set",
+    "basis": "Dose escalation is ongoing (60 to 140 mg QD with fulvestrant; 40 to 180 mg daily as monotherapy) and the poster names no recommended dose.",
+    "files": "snv4818_poster_doses.jpg, snv4818_poster_conclusions.jpg"
+   }
+  ]
  }
 }
