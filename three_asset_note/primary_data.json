@@ -189,7 +189,7 @@
    ]
   },
   {
-   "name": "SNV4818 pooled: H1047X alone vs E542X/E545X alone (read from figures)",
+   "name": "SNV4818 pooled: non-helical alone vs helical alone",
    "a": [
     7,
     23
@@ -197,6 +197,39 @@
    "b": [
     0,
     13
+   ]
+  },
+  {
+   "name": "SNV4818 pooled: double/other vs helical alone",
+   "a": [
+    4,
+    10
+   ],
+   "b": [
+    0,
+    13
+   ]
+  },
+  {
+   "name": "SNV4818 pooled: non-helical or double/other vs helical alone",
+   "a": [
+    11,
+    33
+   ],
+   "b": [
+    0,
+    13
+   ]
+  },
+  {
+   "name": "SNV4818 pooled: non-helical alone vs double/other",
+   "a": [
+    7,
+    23
+   ],
+   "b": [
+    4,
+    10
    ]
   }
  ],
@@ -405,7 +438,7 @@
   {
    "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv",
-   "label": "H1047X alone",
+   "label": "Non-helical (H1047X) alone",
    "x": 4,
    "n": 5,
    "filled": true,
@@ -414,7 +447,7 @@
   {
    "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv_light",
-   "label": "double / other",
+   "label": "Double / other",
    "x": 2,
    "n": 5,
    "filled": true,
@@ -423,7 +456,7 @@
   {
    "block": "SNV4818 + fulv (poster Figures 2 to 4)",
    "style": "snv",
-   "label": "E542X/E545X alone",
+   "label": "Helical (E542X/E545X) alone",
    "x": 0,
    "n": 1,
    "filled": false,
@@ -432,7 +465,7 @@
   {
    "block": "SNV4818 monotherapy, all tumour types",
    "style": "snv",
-   "label": "H1047X alone",
+   "label": "Non-helical (H1047X) alone",
    "x": 3,
    "n": 18,
    "filled": true,
@@ -441,7 +474,7 @@
   {
    "block": "SNV4818 monotherapy, all tumour types",
    "style": "snv_light",
-   "label": "double / other",
+   "label": "Double / other",
    "x": 2,
    "n": 5,
    "filled": true,
@@ -450,7 +483,7 @@
   {
    "block": "SNV4818 monotherapy, all tumour types",
    "style": "snv",
-   "label": "E542X/E545X alone",
+   "label": "Helical (E542X/E545X) alone",
    "x": 0,
    "n": 12,
    "filled": false,
@@ -1456,7 +1489,7 @@
    },
    {
     "file": "snv4818_poster_waterfall.jpg",
-    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2 (tumour waterfall). Check the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 H1047X (teal), 2 of 5 double/other (purple), 0 of 1 E542X/E545X (white). (A) monotherapy: cPR in 3 of 18 H1047X, 2 of 5 double/other, 0 of 12 E542X/E545X. These are the denominators plotted.",
+    "check": "Yap et al., SABCS 2026 poster P1-4-25, Figure 2 (tumour waterfall). Check the BOR row against the PIK3CA mutation row. (B) fulvestrant: cPR in 4 of 5 non-helical (H1047X key, teal), 2 of 5 double/other (purple), 0 of 1 helical (E542X/E545X key, white). (A) monotherapy: cPR in 3 of 18 non-helical, 2 of 5 double/other, 0 of 12 helical. These are the denominators plotted.",
     "boxes": [
      [
       0.099,
@@ -1486,7 +1519,7 @@
    },
    {
     "file": "snv4818_poster_ctdna_by_mutation.jpg",
-    "check": "Same poster, Figure 4 (Results 11 of 12): ctDNA change at C2D1 with bars colour-coded by mutation and BOR underneath. Cross-check of responders: (B) fulvestrant, 6 cPR = 4 teal H1047X bars + 2 purple double/other bars, none white; (A) monotherapy, 5 cPR = 3 H1047X + 2 double/other, none E542X/E545X. Also check the ctDNA split in 4d: fulvestrant bars at or below -50% are 9 of 9 H1047X, 4 of 5 double/other, 3 of 4 E542X/E545X (16/18, matching the poster text).",
+    "check": "Same poster, Figure 4 (Results 11 of 12): ctDNA change at C2D1 with bars colour-coded by mutation and BOR underneath. Cross-check of responders: (B) fulvestrant, 6 cPR = 4 teal non-helical (H1047X) bars + 2 purple double/other bars, none white; (A) monotherapy, 5 cPR = 3 non-helical + 2 double/other, none helical. Also check the ctDNA split in 4d: fulvestrant bars at or below -50% are 9 of 9 non-helical, 4 of 5 double/other, 3 of 4 helical (16/18, matching the poster text).",
     "boxes": [
      [
       0.06,
@@ -1504,7 +1537,7 @@
    },
    {
     "file": "snv4818_poster_swimmer_pfs.jpg",
-    "check": "Same poster, Figure 3. Cross-check of the fulvestrant cohort: rows with measurable disease (Y) show HX 4 cPR + 1 SD, DM 2 cPR + 3 SD, EX 1 SD.",
+    "check": "Same poster, Figure 3. Cross-check of the fulvestrant cohort: rows with measurable disease (Y) show HX (non-helical) 4 cPR + 1 SD, DM (double) 2 cPR + 3 SD, EX (helical) 1 SD.",
     "boxes": [
      [
       0.543,
@@ -2503,7 +2536,7 @@
   "note": "ctDNA fall of 50% or more at C2D1, counted from bar colours in poster Figure 4. Fulvestrant counts sum to the poster's 16/18. Monotherapy helical count is approximate: three bars near zero have no visible colour.",
   "fulvestrant": [
    {
-    "mutation": "H1047X",
+    "mutation": "non-helical (H1047X)",
     "x": 9,
     "n": 9,
     "cleared": 8
@@ -2515,7 +2548,7 @@
     "cleared": 2
    },
    {
-    "mutation": "E542X/E545X",
+    "mutation": "helical (E542X/E545X)",
     "x": 3,
     "n": 4,
     "cleared": 1,
@@ -4491,5 +4524,11 @@
    "how": "Printed on each source: zovegalisib doublet 13 Jan 2026, triplet 13 Apr 2026, tersolisib 25 Sep 2026, SNV4818 26 May 2026.",
    "files": "relay_esmo_tat_slide8_orr.png, relay_deck_s16_orr.png, terso_sabcs26_p11_orr.png, snv4818_poster_methods_cutoff.jpg"
   }
- ]
+ ],
+ "snv4818_mutation_groups": {
+  "note": "SNV4818 patients are grouped as helical (the poster's E542X/E545X key, white), non-helical (the poster's H1047X key, teal; kinase domain) and double/other (purple; per the Table 1 footnotes most double mutations include H1047X). The poster's own key names are kept in brackets so the screenshots can be checked.",
+  "helical": "E542X/E545X",
+  "non_helical": "H1047X",
+  "double_other": "Double/other"
+ }
 }
