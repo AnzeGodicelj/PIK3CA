@@ -35,7 +35,7 @@
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
    "label": "Zovegalisib 400 mg BID fed + fulv",
-   "detail": "confirmed, ESMO TAT 2026",
+   "detail": "confirmed per Relay release, ESMO TAT 2026",
    "x": 15,
    "n": 35,
    "confirmed": true,
@@ -55,7 +55,7 @@
    "group": "With fulvestrant alone (doublet)",
    "style": "zov2",
    "label": "Zovegalisib 600 mg BID fasted + fulv",
-   "detail": "confirmed, ASCO 2025",
+   "detail": "confirmed per Relay release, ASCO 2025",
    "x": 12,
    "n": 31,
    "confirmed": true,
@@ -2442,6 +2442,56 @@
      ]
     ]
    }
+  ],
+  "labels": [
+   {
+    "file": "relay_asco2025_methods_fasting.png",
+    "check": "Relay, ASCO 2025 poster, Methods. Check: RLY-2608 (zovegalisib) was given '100-1000 mg BID under fasting conditions', so the 600 mg BID cohort is fasted.",
+    "boxes": [
+     [
+      0.3025,
+      0.4072,
+      0.5749,
+      0.5928
+     ]
+    ]
+   },
+   {
+    "file": "relay_esmo_tat_slide5_pk_fed_fasted.png",
+    "check": "Varkaris et al., ESMO TAT 2026, slide 5. Check: title names '400 mg BID Fed and 600 mg BID Fasted' and says exposures are comparable.",
+    "boxes": [
+     [
+      0.4947,
+      0.0572,
+      0.8881,
+      0.1195
+     ]
+    ]
+   },
+   {
+    "file": "relay_esmo_tat_slide12_conclusions.png",
+    "check": "Same deck, slide 12. Check: '600 mg BID + fulvestrant in fasted patients'; 400 mg BID fed 'taken with food'; Phase 3 ReDiscover-2 uses '400 mg BID fed + fulvestrant'.",
+    "boxes": [
+     [
+      0.4593,
+      0.2372,
+      0.5934,
+      0.2874
+     ],
+     [
+      0.37,
+      0.3454,
+      0.4908,
+      0.3956
+     ],
+     [
+      0.6378,
+      0.6699,
+      0.9068,
+      0.7201
+     ]
+    ]
+   }
   ]
  },
  "no_screenshot": [
@@ -4343,5 +4393,103 @@
    ],
    "source": "zovega_framework"
   }
- }
+ },
+ "label_provenance": [
+  {
+   "label": "Zovegalisib 400 mg BID fed",
+   "status": "stated on the source",
+   "how": "Printed in the titles of ESMO TAT 2026 slides 6, 8, 9 and 10 ('400 mg BID Fed'), with '(RP2D)' on slides 6 and 8. Slide 12 says the dose is 'taken with food' and that the Phase 3 ReDiscover-2 trial uses '400 mg BID fed'.",
+   "files": "relay_esmo_tat_slide8_orr.png, relay_esmo_tat_slide6_baseline.png, relay_esmo_tat_slide10_traes.png, relay_esmo_tat_slide12_conclusions.png"
+  },
+  {
+   "label": "Zovegalisib 600 mg BID fasted",
+   "status": "stated on the source",
+   "how": "The ASCO 2025 poster's tables say only '600 mg BID'. Its Methods state that all patients received RLY-2608 '100-1000 mg BID under fasting conditions'. ESMO TAT 2026 slide 5 is titled '400 mg BID Fed and 600 mg BID Fasted', and slide 12 refers to 'zovegalisib 600 mg BID + fulvestrant in fasted patients'.",
+   "files": "relay_asco2025_methods_fasting.png, relay_esmo_tat_slide5_pk_fed_fasted.png, relay_esmo_tat_slide12_conclusions.png"
+  },
+  {
+   "label": "Fed and fasted doses give comparable exposure",
+   "status": "stated on the source",
+   "how": "ESMO TAT 2026 slide 5 title and slide 12. This is Relay's PK claim, not an efficacy equivalence.",
+   "files": "relay_esmo_tat_slide5_pk_fed_fasted.png"
+  },
+  {
+   "label": "Zovegalisib triplet doses (100 to 200 mg BID with atirmociclib 300 mg BID)",
+   "status": "stated on the source",
+   "how": "Relay triplet deck slide 15. The slides I hold do not say whether triplet dosing was fed or fasted, so no fed or fasted label is used for the triplet. The 150 mg BID go-forward dose comes from Relay's triplet release as cited in the comparison, not from a screenshot here.",
+   "files": "relay_deck_s15_pk.png"
+  },
+  {
+   "label": "Zovegalisib doublet responses 'confirmed' (15/35 and 12/31)",
+   "status": "inherited, not printed on the source",
+   "how": "ESMO slide 8 and ASCO 2025 Figure 4 print 'ORR' without the word confirmed. The 'confirmed' label is carried over from the ZOVEGA framework, which takes it from Relay's press releases. I have not re-verified it on a slide; treat these two as 'as reported'.",
+   "files": "relay_esmo_tat_slide8_orr.png, relay_asco2025_waterfall_pfs.png"
+  },
+  {
+   "label": "Zovegalisib triplet 13/34 confirmed vs. 15/34 all",
+   "status": "stated on the source",
+   "how": "Slide 16 footnote: 'ORR includes 2 unconfirmed PR'.",
+   "files": "relay_deck_s16_footnote.png"
+  },
+  {
+   "label": "Zovegalisib '2L only' subset (11/21)",
+   "status": "stated as a percentage; count derived by me",
+   "how": "Slide 8 prints 'ORR in 2L only: 52.4% (N=21)'; 11/21 is the only count that gives 52.4%.",
+   "files": "relay_esmo_tat_slide8_orr.png"
+  },
+  {
+   "label": "Treatment-related (zovegalisib) vs. all-cause (tersolisib, SNV4818) adverse events",
+   "status": "stated on the source",
+   "how": "Relay slides and tables are headed 'TRAEs'; the tersolisib Table 2 and the SNV4818 Table 2 are headed 'TEAEs'. The tersolisib side text and SNV4818 Supplementary Table 1 give treatment-related rates separately.",
+   "files": "relay_esmo_tat_slide10_traes.png, relay_asco2025_safety_table.png, relay_deck_s18_table.png, terso_sabcs26_p9_safety.png, snv4818_poster_table2_safety.jpg, snv4818_poster_tableS1_traes.jpg"
+  },
+  {
+   "label": "Tersolisib 60 mg and CDK4/6 partner",
+   "status": "stated on the source",
+   "how": "Column headers of the poster's Table 1, Table 2 and Figure 4 table ('60 mg' vs. 'All doses'; palbociclib, ribociclib, abemaciclib). Totals across partners (n = 109, 18/70) are my sums. Fed or fasted dosing is not stated on the poster pages used.",
+   "files": "terso_sabcs26_p11_orr.png, terso_sabcs26_p9_safety.png, terso_sabcs26_p6_baseline.png"
+  },
+  {
+   "label": "Tersolisib confirmed vs. unconfirmed",
+   "status": "stated on the source",
+   "how": "Figure 4 footnote gives the number of unconfirmed responses per column (1, 0, 1, 1 at 60 mg); per patient, the uPR tile colour.",
+   "files": "terso_sabcs26_p11_footnote.png, terso_sabcs26_p11_tiles_zoom.png"
+  },
+  {
+   "label": "Tersolisib CDK4/6-naive, CDK4/6-experienced, first line, per-patient dose",
+   "status": "derived by me",
+   "how": "Read per patient from the tiles and bar colours of Figure 4: grey 'Prior CDK4/6i' tile = none; 'Prior LOT' 0 = first line (Table 1 defines prior lines as lines for advanced breast cancer, so adjuvant therapy is not counted); bar colour = dose. Lilly does not tabulate these groups.",
+   "files": "terso_sabcs26_p11_orr.png, terso_sabcs26_p11_tiles_zoom.png"
+  },
+  {
+   "label": "SNV4818 doses and schedules (QD, BID; monotherapy vs. + fulvestrant)",
+   "status": "stated on the source",
+   "how": "Poster Results 1 of 12 and the treatment keys of Figures 2 to 4. Fed or fasted dosing is not stated on the poster pages used, so none is claimed.",
+   "files": "snv4818_poster_doses.jpg, snv4818_poster_waterfall.jpg"
+  },
+  {
+   "label": "SNV4818 confirmed responses",
+   "status": "stated on the source",
+   "how": "Poster text and BOR rows use cPR and uPR.",
+   "files": "snv4818_poster_efficacy_text.jpg"
+  },
+  {
+   "label": "Mutation type (kinase H1047X, helical E542X/E545X, double/other)",
+   "status": "stated per patient; group counts derived by me",
+   "how": "SNV4818: colour key under each bar. Zovegalisib: mutation rows on slides 8 and 16. Tersolisib: the poster's ctDNA figure tiles, as in the ZOVEGA framework.",
+   "files": "snv4818_poster_waterfall.jpg, relay_esmo_tat_slide8_rows.png, relay_deck_s16_mutation_rows.png, terso_sabcs26_p10_ctdna_tiles.png"
+  },
+  {
+   "label": "Prediabetes or diabetes",
+   "status": "stated on the source",
+   "how": "Each source's own definition, from its baseline table footnotes; the definitions differ (HbA1c and glucose thresholds, BMI in the zovegalisib doublet), so the bars are not strictly like for like.",
+   "files": "relay_deck_s14_baseline.png, terso_sabcs26_p6_baseline.png, snv4818_poster_baseline.jpg"
+  },
+  {
+   "label": "Data cutoffs",
+   "status": "stated on the source",
+   "how": "Printed on each source: zovegalisib doublet 13 Jan 2026, triplet 13 Apr 2026, tersolisib 25 Sep 2026, SNV4818 26 May 2026.",
+   "files": "relay_esmo_tat_slide8_orr.png, relay_deck_s16_orr.png, terso_sabcs26_p11_orr.png, snv4818_poster_methods_cutoff.jpg"
+  }
+ ]
 }
