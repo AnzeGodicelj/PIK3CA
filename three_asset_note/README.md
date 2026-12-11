@@ -14,3 +14,7 @@ with SNV4818 (RAE346) added from SABCS 2026 poster P1-4-25 (numbered P1-4-22 in 
 Run: `pip install matplotlib scipy jupyter`, then `jupyter nbconvert --to notebook --execute --inplace three_asset_comparison.ipynb` from this folder.
 
 SNV4818 response-by-mutation counts come from the poster's colour-coded mutation key against the best-response row (Figures 2, 3 and 4 agree); Novartis shows this per patient but does not tabulate it.
+
+## Summary note
+
+`summary_note.ipynb` (and `summary_note.html`) is the short, figure-heavy version: one key-message paragraph and six figures, each with a one-line takeaway, its source screenshots with the numbers used boxed in red, the code, and a source line. It reads the same `primary_data.json` as the full notebook.
