@@ -28,6 +28,10 @@
   "synnovation_patent": {
    "citation": "WO2023205680 (Synnovation): example compounds active in H1047R cells, inactive in E545K cells",
    "url": "https://patents.google.com/patent/WO2023205680A1/en"
+  },
+  "relay_triplet_release": {
+   "citation": "Relay Therapeutics release on the zovegalisib + atirmociclib triplet, April 2026 (data cutoff 13 April 2026)",
+   "url": "https://finviz.com/news/347683/relay-therapeutics-announces-clinical-data-for-zovegalisib-plus-atirmociclib-triplet-combination-supportive-of-further-development-in-frontline-metastatic-breast-cancer"
   }
  },
  "orr": [
@@ -747,7 +751,7 @@
    },
    {
     "file": "relay_deck_s16_orr.png",
-    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: zovegalisib + atirmociclib + fulv ORR 15/34, all responses.",
+    "check": "Relay triplet deck, 27 Apr 2026, slide 16. Check: zovegalisib + atirmociclib + fulv ORR 15/34, all responses. Doses: the slide gives no per-patient dose, only 'at or below possible Ph3 doses'. Relay's release names 150 mg BID as the potential Phase 3 dose and says 62 of 69 enrolled patients were at or below it (no split by dose); slide 15 shows 100, 150 and 200 mg BID triplet dose levels.",
     "boxes": [
      [
       0.465,
@@ -2092,7 +2096,7 @@
    },
    {
     "file": "relay_deck_s16_orr.png",
-    "check": "Relay triplet deck, slide 16. Check: ORR 15/34 (44%) including 2 unconfirmed, so 13/34 (38%) confirmed. The texted '40%' sits between the two.",
+    "check": "Relay triplet deck, slide 16. Check: ORR 15/34 (44%) including 2 unconfirmed, so 13/34 (38%) confirmed. The texted '40%' sits between the two. Doses: the slide gives no per-patient dose, only 'at or below possible Ph3 doses'. Relay's release names 150 mg BID as the potential Phase 3 dose and says 62 of 69 enrolled patients were at or below it (no split by dose); slide 15 shows 100, 150 and 200 mg BID triplet dose levels.",
     "boxes": [
      [
       0.465,
@@ -9147,7 +9151,8 @@
    "ddi_fold": 2.5,
    "triplet_zovega_dose_mg_bid": 150,
    "doublet_phase3_dose_mg_bid": 400,
-   "source": "relay_jan2026"
+   "source": "relay_jan2026",
+   "dose_note": "150 mg BID is the potential Phase 3 dose per Relay's release (source relay_triplet_release); the 34 evaluable patients were at or below it."
   },
   "tersolisib_table": {
    "orr_60mg": [
@@ -9219,10 +9224,10 @@
    "files": "relay_esmo_tat_slide5_pk_fed_fasted.png"
   },
   {
-   "label": "Zovegalisib triplet doses (100 to 200 mg BID with atirmociclib 300 mg BID)",
-   "status": "stated on the source",
-   "how": "Relay triplet deck slide 15. The slides I hold do not say whether triplet dosing was fed or fasted, so no fed or fasted label is used for the triplet. The 150 mg BID go-forward dose comes from Relay's triplet release as cited in the comparison, not from a screenshot here.",
-   "files": "relay_deck_s15_pk.png"
+   "label": "Zovegalisib triplet doses (15/34 is 'at or below possible Phase 3 doses')",
+   "status": "partly stated; per-patient dose not given",
+   "how": "Slide 16, which carries the 15/34 response rate, states no doses beyond 'at or below possible Ph3 doses'. Relay's April 2026 release names 150 mg BID as the potential Phase 3 dose (average concentration just below IC90) and says 62 of 69 enrolled patients were at or below it, with no split by dose. Slide 15 shows 100, 150 and 200 mg BID dose levels with atirmociclib 300 mg BID; the release says the 2.5x exposure rise held regardless of atirmociclib dose. Fed or fasted dosing is not stated, so no such label is used.",
+   "files": "relay_deck_s16_orr.png, relay_deck_s15_pk.png"
   },
   {
    "label": "Zovegalisib doublet responses 'confirmed' (15/35 and 12/31)",
